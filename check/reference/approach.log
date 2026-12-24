@@ -1,0 +1,9 @@
+approach: nominal turn endpoint 0.18 m before each disk center
+t=0.000 s  errors to final setpoints (mm): [566.26808859 840.49782515]  axis (deg): [168.49521793 168.58647026]
+t=8.000 s  errors to final setpoints (mm): [85.47577511 89.47429466]  axis (deg): [0.88693162 0.88691352]
+t=12.000 s  errors to final setpoints (mm): [0.43871106 0.58129001]  axis (deg): [0.03878639 0.03484157]
+t=15.000 s  errors to final setpoints (mm): [0.0137058  0.01437097]  axis (deg): [0.00038078 0.0003822 ]
+last 1 s peak position errors (mm): [0.01712869 0.01819432]
+peak base rotation 1.16580 deg, min arm joint margin 0.8903 rad
+peak joint speed 0.80999 rad/s, peak actuator torque 0.9358 Nm
+PASS: 3000 steps, no modeled contacts, warnings or arm limit violations.

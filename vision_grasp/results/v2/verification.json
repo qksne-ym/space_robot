@@ -1,0 +1,135 @@
+{
+  "scope": "complete study",
+  "batches": {
+    "v1": {
+      "trials": 1200,
+      "source_sha256": "791b0beeae9c93946367f9504274721998b9d469e93612f632611c02b38f076e",
+      "grasp_trials": 1000,
+      "grasp_successes": 585,
+      "negative_trials": 200,
+      "safe_refusals_negative": 200,
+      "active_aborts_negative": 100,
+      "early_contacts": 200,
+      "passed_by_case": {
+        "static": 100,
+        "translation": 100,
+        "v10": 100,
+        "v20": 0,
+        "rotation": 100,
+        "yaw1": 0,
+        "yaw3": 0,
+        "combined": 100,
+        "noise1": 85,
+        "noise5": 0,
+        "unreachable": 0,
+        "blind": 0
+      }
+    },
+    "full": {
+      "trials": 1200,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 1000,
+      "grasp_successes": 900,
+      "negative_trials": 200,
+      "safe_refusals_negative": 200,
+      "active_aborts_negative": 200,
+      "early_contacts": 0,
+      "passed_by_case": {
+        "static": 100,
+        "translation": 100,
+        "v10": 100,
+        "v20": 100,
+        "rotation": 100,
+        "yaw1": 100,
+        "yaw3": 0,
+        "combined": 100,
+        "noise1": 100,
+        "noise5": 100,
+        "unreachable": 0,
+        "blind": 0
+      }
+    },
+    "guard": {
+      "trials": 20,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 20,
+      "grasp_successes": 0,
+      "negative_trials": 0,
+      "safe_refusals_negative": 0,
+      "active_aborts_negative": 0,
+      "early_contacts": 0,
+      "passed_by_case": {
+        "v20": 0,
+        "yaw1": 0
+      }
+    },
+    "redundancy": {
+      "trials": 20,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 20,
+      "grasp_successes": 0,
+      "negative_trials": 0,
+      "safe_refusals_negative": 0,
+      "active_aborts_negative": 0,
+      "early_contacts": 20,
+      "passed_by_case": {
+        "v20": 0,
+        "yaw1": 0
+      }
+    },
+    "timing": {
+      "trials": 20,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 20,
+      "grasp_successes": 10,
+      "negative_trials": 0,
+      "safe_refusals_negative": 0,
+      "active_aborts_negative": 0,
+      "early_contacts": 10,
+      "passed_by_case": {
+        "v20": 0,
+        "yaw1": 10
+      }
+    },
+    "multi_seed": {
+      "trials": 20,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 20,
+      "grasp_successes": 10,
+      "negative_trials": 0,
+      "safe_refusals_negative": 0,
+      "active_aborts_negative": 0,
+      "early_contacts": 10,
+      "passed_by_case": {
+        "v20": 0,
+        "yaw1": 10
+      }
+    },
+    "no_mpc": {
+      "trials": 20,
+      "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86",
+      "grasp_trials": 20,
+      "grasp_successes": 20,
+      "negative_trials": 0,
+      "safe_refusals_negative": 0,
+      "active_aborts_negative": 0,
+      "early_contacts": 0,
+      "passed_by_case": {
+        "v20": 10,
+        "yaw1": 10
+      }
+    }
+  },
+  "trials": 2500,
+  "paired_with": {
+    "v1": 1300,
+    "full": 100
+  },
+  "live": {
+    "sent": 365,
+    "received": 364,
+    "accepted": 364,
+    "samples": 3655,
+    "replay_identical": true
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "controller_sha256": "791b0beeae9c93946367f9504274721998b9d469e93612f632611c02b38f076e",
+  "campaign": {
+    "total": 400,
+    "passed": 400,
+    "found_intercept": 400,
+    "entered_close": 400,
+    "unexpected_contacts": 0,
+    "early_pad_touch": 0,
+    "unsuccessful": {},
+    "success_by_case": {
+      "combined": [
+        100,
+        100
+      ],
+      "rotation": [
+        100,
+        100
+      ],
+      "static": [
+        100,
+        100
+      ],
+      "translation": [
+        100,
+        100
+      ]
+    }
+  },
+  "stress": {
+    "total": 40,
+    "passed": 28,
+    "found_intercept": 33,
+    "entered_close": 28,
+    "unexpected_contacts": 0,
+    "early_pad_touch": 4,
+    "unsuccessful": {
+      "no collision-free common intercept": 5,
+      "cannot synchronize": 4,
+      "timeout or stopped in SEARCH": 2,
+      "lost vision during retreat": 1
+    },
+    "success_by_case": {
+      "blind": [
+        0,
+        2
+      ],
+      "extended": [
+        2,
+        2
+      ],
+      "frequency10": [
+        2,
+        2
+      ],
+      "frequency30": [
+        2,
+        2
+      ],
+      "ideal": [
+        2,
+        2
+      ],
+      "jitter": [
+        2,
+        2
+      ],
+      "latency0": [
+        2,
+        2
+      ],
+      "latency150": [
+        2,
+        2
+      ],
+      "noise1": [
+        2,
+        2
+      ],
+      "noise5": [
+        0,
+        2
+      ],
+      "occluded": [
+        2,
+        2
+      ],
+      "pitch05": [
+        2,
+        2
+      ],
+      "roll1": [
+        2,
+        2
+      ],
+      "step1ms": [
+        2,
+        2
+      ],
+      "step2_5ms": [
+        2,
+        2
+      ],
+      "unreachable": [
+        0,
+        2
+      ],
+      "v10": [
+        2,
+        2
+      ],
+      "v20": [
+        0,
+        2
+      ],
+      "yaw1": [
+        0,
+        2
+      ],
+      "yaw3": [
+        0,
+        2
+      ]
+    }
+  },
+  "live": {
+    "replay_identical": true,
+    "samples": 4912,
+    "video_frames": 591,
+    "poses_sent": 490,
+    "poses_used": 489,
+    "slip_mm": 0.06928,
+    "rotation_deg": 0.04028,
+    "min_pad_N": 3.62531,
+    "over_5ms": 29
+  }
+}

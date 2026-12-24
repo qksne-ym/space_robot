@@ -1,0 +1,21 @@
+{
+  "source_sha256": "791b0beeae9c93946367f9504274721998b9d469e93612f632611c02b38f076e",
+  "variant": "v1",
+  "first": 0,
+  "seeds_per_case": 100,
+  "cases": [
+    "blind",
+    "combined",
+    "noise1",
+    "noise5",
+    "rotation",
+    "static",
+    "translation",
+    "unreachable",
+    "v10",
+    "v20",
+    "yaw1",
+    "yaw3"
+  ],
+  "legacy_sha256": "b049a7c786084a9979dddf88bf7aaf16c836dc4d14d3f7789b79058bb509ae1f"
+}

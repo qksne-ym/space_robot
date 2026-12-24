@@ -1,0 +1,732 @@
+{
+  "case": "yaw3",
+  "sensor": {
+    "mode": "replayed",
+    "seed": 0,
+    "position_std_mm": 0.3,
+    "attitude_std_deg": 0.030000001398114488,
+    "frames": 8,
+    "accepted": 8,
+    "ready_s": 0.4,
+    "frames_sha256": "597d86e616d31206f96640f2c07fc4774db5ead6fdc1b5fecca71ce1c58387fc",
+    "last_exposure_s": 0.35,
+    "v_mm_s": [
+      1.758749,
+      -0.293864,
+      -0.794709
+    ],
+    "omega_deg_s": [
+      0.094751,
+      -0.082881,
+      3.078445
+    ]
+  },
+  "planning_slot_s": 1.4,
+  "hold_s": 5.0,
+  "closure_allowance_s": 1.0,
+  "depth_m": 0.0275534,
+  "formal_first_request": {
+    "request_s": 0.4,
+    "attempted": 24,
+    "kinematic": 0,
+    "rejected": {
+      "turn clearance": 3,
+      "discontinuous IK": 3,
+      "future mobility": 5,
+      "turn IK": 13
+    },
+    "finalists": [],
+    "selected": null
+  },
+  "expanded": {
+    "grid": {
+      "turn_s": [
+        2.6,
+        3.0,
+        3.4,
+        3.8,
+        4.2,
+        4.7,
+        5.25,
+        5.4
+      ],
+      "turn_depth_m": [
+        0.11,
+        0.125,
+        0.14,
+        0.145,
+        0.15,
+        0.18
+      ],
+      "match_s": [
+        0.85,
+        1.3,
+        1.65,
+        1.9,
+        2.35,
+        3.2
+      ],
+      "approach_s": [
+        1.35,
+        2.1,
+        2.95,
+        3.4,
+        4.9,
+        9.055825
+      ],
+      "ik_seeds": [
+        "wrist",
+        "right_fold",
+        "dual_fold",
+        "left_fold",
+        "elbow1",
+        "roll1",
+        "elbow-1",
+        "roll-1",
+        "current",
+        "center",
+        "random0",
+        "random1"
+      ],
+      "absolute_nominal_close_range_s": [
+        7.05,
+        19.905825
+      ]
+    },
+    "unique_turn_ik": {
+      "attempts": 576,
+      "passed": 335
+    },
+    "combinations": 20736,
+    "passed_through_stage": {
+      "turn IK": 12060,
+      "turn": 2340,
+      "match and sync": 1926,
+      "approach": 188,
+      "closure": 47,
+      "hold": 0
+    },
+    "first_failure": {
+      "turn bounds": 7380,
+      "turn IK": 8676,
+      "discontinuous IK": 1881,
+      "future mobility": 459,
+      "turn clearance": 2340
+    },
+    "failed_at_stage": {
+      "turn": 9720,
+      "turn IK": 8676,
+      "hold": 47,
+      "closure": 141,
+      "approach": 1738,
+      "match and sync": 414
+    },
+    "preview_screen_calls": 2610,
+    "failure_details_after_ik": {
+      "turn/turn bounds": 7380,
+      "hold/discontinuous IK": 40,
+      "closure/discontinuous IK": 112,
+      "approach/discontinuous IK": 1405,
+      "closure/future mobility": 29,
+      "approach/future mobility": 333,
+      "hold/future mobility": 7,
+      "turn/turn clearance": 2340,
+      "match and sync/future mobility": 90,
+      "match and sync/discontinuous IK": 324
+    },
+    "limit_combinations": {
+      "turn bounds/rate": 7380,
+      "future mobility/sigma": 340,
+      "future mobility/sigma+rate+acceleration": 97,
+      "future mobility/sigma+rate": 5,
+      "future mobility/rate": 11,
+      "future mobility/rate+acceleration": 6
+    },
+    "failures_by_turn_after_ik": {
+      "2.6": {
+        "turn": 2412
+      },
+      "3.0": {
+        "turn": 2268,
+        "hold": 20,
+        "closure": 28,
+        "approach": 96
+      },
+      "3.4": {
+        "turn": 2160,
+        "hold": 21,
+        "closure": 42,
+        "approach": 189
+      },
+      "3.8": {
+        "turn": 1800,
+        "hold": 6,
+        "closure": 35,
+        "approach": 355,
+        "match and sync": 36
+      },
+      "4.2": {
+        "closure": 24,
+        "approach": 372,
+        "match and sync": 36,
+        "turn": 216
+      },
+      "4.7": {
+        "closure": 12,
+        "approach": 348,
+        "match and sync": 72,
+        "turn": 216
+      },
+      "5.25": {
+        "approach": 252,
+        "match and sync": 180,
+        "turn": 216
+      },
+      "5.4": {
+        "turn": 432,
+        "approach": 126,
+        "match and sync": 90
+      }
+    },
+    "furthest_failed_example": {
+      "verified_nodes": 16,
+      "first_failed_stage": "hold",
+      "first_failure": "discontinuous IK",
+      "last_verified_s": 9.28333,
+      "turn_s": 3.0,
+      "distance_m": 0.14,
+      "match_s": 0.85,
+      "approach_s": 1.35,
+      "seed": "dual_fold",
+      "nominal_close_s": 7.45
+    },
+    "dynamics": {
+      "tested": 0,
+      "rejected": {},
+      "passed": 0,
+      "examples": []
+    }
+  },
+  "relaxed_endpoints": {
+    "description": "Independent dual IK only, fixed base, no path, collision, rate or hold check",
+    "seeds_per_time": 20,
+    "columns": [
+      "absolute_s",
+      "solved",
+      "best_sigma"
+    ],
+    "points": [
+      [
+        2.0,
+        19,
+        0.135593
+      ],
+      [
+        3.0,
+        19,
+        0.139429
+      ],
+      [
+        4.0,
+        19,
+        0.135725
+      ],
+      [
+        5.0,
+        17,
+        0.129017
+      ],
+      [
+        6.0,
+        3,
+        0.116149
+      ],
+      [
+        7.0,
+        3,
+        0.116473
+      ],
+      [
+        8.0,
+        3,
+        0.097033
+      ],
+      [
+        9.0,
+        2,
+        0.063457
+      ],
+      [
+        10.0,
+        0,
+        null
+      ],
+      [
+        11.0,
+        0,
+        null
+      ],
+      [
+        12.0,
+        0,
+        null
+      ],
+      [
+        13.0,
+        0,
+        null
+      ],
+      [
+        14.0,
+        0,
+        null
+      ],
+      [
+        15.0,
+        0,
+        null
+      ],
+      [
+        16.0,
+        0,
+        null
+      ],
+      [
+        17.0,
+        0,
+        null
+      ],
+      [
+        18.0,
+        0,
+        null
+      ],
+      [
+        19.0,
+        0,
+        null
+      ],
+      [
+        20.0,
+        0,
+        null
+      ],
+      [
+        21.0,
+        0,
+        null
+      ],
+      [
+        22.0,
+        0,
+        null
+      ],
+      [
+        23.0,
+        0,
+        null
+      ],
+      [
+        24.0,
+        0,
+        null
+      ],
+      [
+        25.0,
+        0,
+        null
+      ],
+      [
+        26.0,
+        0,
+        null
+      ],
+      [
+        27.0,
+        0,
+        null
+      ],
+      [
+        28.0,
+        0,
+        null
+      ],
+      [
+        29.0,
+        0,
+        null
+      ],
+      [
+        30.0,
+        0,
+        null
+      ]
+    ]
+  },
+  "noiseless_control": {
+    "sensor": {
+      "mode": "regenerated mock",
+      "seed": 0,
+      "position_std_mm": 0.0,
+      "attitude_std_deg": 0.0,
+      "frames": 8,
+      "accepted": 8,
+      "ready_s": 0.4,
+      "frames_sha256": "6b702332ee3d0ffe2eabdfdb13ebb6d04150f896aa1bef685bcbd639ead502ba",
+      "last_exposure_s": 0.35,
+      "v_mm_s": [
+        -0.000338,
+        -2e-06,
+        -0.000174
+      ],
+      "omega_deg_s": [
+        -4.1e-05,
+        7.9e-05,
+        2.999998
+      ]
+    },
+    "formal_first_request": {
+      "request_s": 0.4,
+      "attempted": 24,
+      "kinematic": 0,
+      "rejected": {
+        "turn clearance": 2,
+        "turn bounds": 1,
+        "future mobility": 2,
+        "turn IK": 13,
+        "discontinuous IK": 6
+      },
+      "finalists": [],
+      "selected": null
+    },
+    "expanded": {
+      "grid": {
+        "turn_s": [
+          2.6,
+          3.0,
+          3.4,
+          3.8,
+          4.2,
+          4.7,
+          5.25,
+          5.4
+        ],
+        "turn_depth_m": [
+          0.11,
+          0.125,
+          0.14,
+          0.145,
+          0.15,
+          0.18
+        ],
+        "match_s": [
+          0.85,
+          1.3,
+          1.65,
+          1.9,
+          2.35,
+          3.2
+        ],
+        "approach_s": [
+          1.35,
+          2.1,
+          2.95,
+          3.4,
+          4.9,
+          9.055825
+        ],
+        "ik_seeds": [
+          "wrist",
+          "right_fold",
+          "dual_fold",
+          "left_fold",
+          "elbow1",
+          "roll1",
+          "elbow-1",
+          "roll-1",
+          "current",
+          "center",
+          "random0",
+          "random1"
+        ],
+        "absolute_nominal_close_range_s": [
+          7.05,
+          19.905825
+        ]
+      },
+      "unique_turn_ik": {
+        "attempts": 576,
+        "passed": 379
+      },
+      "combinations": 20736,
+      "passed_through_stage": {
+        "turn IK": 13644,
+        "turn": 2700,
+        "match and sync": 2340,
+        "approach": 289,
+        "closure": 102,
+        "hold": 0
+      },
+      "first_failure": {
+        "turn bounds": 8172,
+        "turn IK": 7092,
+        "discontinuous IK": 2325,
+        "future mobility": 375,
+        "turn clearance": 2772
+      },
+      "failed_at_stage": {
+        "turn": 10944,
+        "turn IK": 7092,
+        "hold": 102,
+        "closure": 187,
+        "approach": 2051,
+        "match and sync": 360
+      },
+      "preview_screen_calls": 3004,
+      "failure_details_after_ik": {
+        "turn/turn bounds": 8172,
+        "hold/discontinuous IK": 102,
+        "closure/discontinuous IK": 160,
+        "approach/discontinuous IK": 1709,
+        "closure/future mobility": 27,
+        "approach/future mobility": 342,
+        "turn/turn clearance": 2772,
+        "match and sync/discontinuous IK": 354,
+        "match and sync/future mobility": 6
+      },
+      "limit_combinations": {
+        "turn bounds/rate": 8172,
+        "future mobility/sigma": 288,
+        "future mobility/sigma+acceleration": 12,
+        "future mobility/sigma+rate+acceleration": 46,
+        "future mobility/rate": 5,
+        "future mobility/sigma+rate": 18,
+        "future mobility/rate+acceleration": 6
+      },
+      "failures_by_turn_after_ik": {
+        "2.6": {
+          "turn": 2520
+        },
+        "3.0": {
+          "turn": 2412,
+          "hold": 18,
+          "closure": 16,
+          "approach": 38
+        },
+        "3.4": {
+          "turn": 2160,
+          "hold": 42,
+          "closure": 49,
+          "approach": 161
+        },
+        "3.8": {
+          "turn": 1836,
+          "hold": 28,
+          "closure": 52,
+          "approach": 352,
+          "match and sync": 108
+        },
+        "4.2": {
+          "turn": 1368,
+          "hold": 14,
+          "closure": 34,
+          "approach": 420,
+          "match and sync": 72
+        },
+        "4.7": {
+          "closure": 24,
+          "approach": 372,
+          "match and sync": 36,
+          "turn": 216
+        },
+        "5.25": {
+          "closure": 6,
+          "approach": 354,
+          "match and sync": 72,
+          "turn": 216
+        },
+        "5.4": {
+          "closure": 6,
+          "approach": 354,
+          "match and sync": 72,
+          "turn": 216
+        }
+      },
+      "furthest_failed_example": {
+        "verified_nodes": 17,
+        "first_failed_stage": "hold",
+        "first_failure": "discontinuous IK",
+        "last_verified_s": 10.11667,
+        "turn_s": 3.0,
+        "distance_m": 0.15,
+        "match_s": 0.85,
+        "approach_s": 1.35,
+        "seed": "dual_fold",
+        "nominal_close_s": 7.45
+      },
+      "dynamics": {
+        "tested": 0,
+        "rejected": {},
+        "passed": 0,
+        "examples": []
+      }
+    },
+    "relaxed_endpoints": {
+      "description": "Independent dual IK only, fixed base, no path, collision, rate or hold check",
+      "seeds_per_time": 20,
+      "columns": [
+        "absolute_s",
+        "solved",
+        "best_sigma"
+      ],
+      "points": [
+        [
+          2.0,
+          19,
+          0.135505
+        ],
+        [
+          3.0,
+          19,
+          0.139832
+        ],
+        [
+          4.0,
+          19,
+          0.136128
+        ],
+        [
+          5.0,
+          19,
+          0.130072
+        ],
+        [
+          6.0,
+          3,
+          0.122605
+        ],
+        [
+          7.0,
+          3,
+          0.107435
+        ],
+        [
+          8.0,
+          3,
+          0.106667
+        ],
+        [
+          9.0,
+          3,
+          0.081958
+        ],
+        [
+          10.0,
+          2,
+          0.030434
+        ],
+        [
+          11.0,
+          0,
+          null
+        ],
+        [
+          12.0,
+          0,
+          null
+        ],
+        [
+          13.0,
+          0,
+          null
+        ],
+        [
+          14.0,
+          0,
+          null
+        ],
+        [
+          15.0,
+          0,
+          null
+        ],
+        [
+          16.0,
+          0,
+          null
+        ],
+        [
+          17.0,
+          0,
+          null
+        ],
+        [
+          18.0,
+          0,
+          null
+        ],
+        [
+          19.0,
+          0,
+          null
+        ],
+        [
+          20.0,
+          0,
+          null
+        ],
+        [
+          21.0,
+          0,
+          null
+        ],
+        [
+          22.0,
+          0,
+          null
+        ],
+        [
+          23.0,
+          0,
+          null
+        ],
+        [
+          24.0,
+          0,
+          null
+        ],
+        [
+          25.0,
+          0,
+          null
+        ],
+        [
+          26.0,
+          0,
+          null
+        ],
+        [
+          27.0,
+          0,
+          null
+        ],
+        [
+          28.0,
+          0,
+          null
+        ],
+        [
+          29.0,
+          0,
+          null
+        ],
+        [
+          30.0,
+          0,
+          null
+        ]
+      ]
+    }
+  },
+  "wall_s": 119.876
+}

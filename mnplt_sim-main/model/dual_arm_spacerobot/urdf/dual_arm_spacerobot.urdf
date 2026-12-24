@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot name="dual_arm_spacerobot">
+  <link name="base_link">
+    <inertial>
+      <origin xyz="-1.7764E-14 -6.2172E-15 1.0245" rpy="0 0 0" />
+      <mass value="1493.2" />
+      <inertia ixx="17433.33" ixy="24.429" ixz="-5.0181E-13" iyy="1385.42" iyz="-1.2166E-12" izz="18030.33" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/base_link.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0 0 1 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="Arm_1_link_1">
+    <inertial>
+      <origin xyz="-7.095E-09 0.013631 0.13304" rpy="0 0 0" />
+      <mass value="39.618" />
+      <inertia ixx="0.30554" ixy="-5.1688E-08" ixz="1.649E-08" iyy="0.25403" iyz="-0.030757" izz="0.15563" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="base2Arm_1_link_1" type="continuous">
+    <origin xyz="0.8 0.8 2.1" rpy="0 0 3.1416" />
+    <parent link="base_link" />
+    <child link="Arm_1_link_1" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_2">
+    <inertial>
+      <origin xyz="-1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="-2.2838E-17" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9098 0.44314 0.031373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_1_2_Arm_1_link_2" type="continuous">
+    <origin xyz="0 0.15 0.19" rpy="-1.5708 -1.5708 0" />
+    <parent link="Arm_1_link_1" />
+    <child link="Arm_1_link_2" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_3">
+    <inertial>
+      <origin xyz="8.2647E-10 0.014022 0.93555" rpy="0 0 0" />
+      <mass value="17.88" />
+      <inertia ixx="1.55" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="1.53" iyz="-1.6768E-17" izz="0.041337" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_2_2_Arm_1_link_3" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="1.5708 0 -3.1416" />
+    <parent link="Arm_1_link_2" />
+    <child link="Arm_1_link_3" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_4">
+    <inertial>
+      <origin xyz="1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="-3.9174E-17" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_3_2_Arm_1_link_4" type="continuous">
+    <origin xyz="0 0.1 1.08" rpy="-1.5708 0 0" />
+    <parent link="Arm_1_link_3" />
+    <child link="Arm_1_link_4" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_5">
+    <inertial>
+      <origin xyz="1.1787E-10 0.10442 1.0627" rpy="0 0 0" />
+      <mass value="17.965" />
+      <inertia ixx="1.3" ixy="4.139E-10" ixz="3.2858E-10" iyy="1.17" iyz="0.2" izz="0.13" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_5.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_4_2_Arm_1_link_5" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="-1.5708 -1.5708 0" />
+    <parent link="Arm_1_link_4" />
+    <child link="Arm_1_link_5" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_6">
+    <inertial>
+      <origin xyz="1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="1.7982E-17" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_6.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_5_2_Arm_1_link_6" type="continuous">
+    <origin xyz="0 0.08 1.26" rpy="1.5708 -1.5708 0" />
+    <parent link="Arm_1_link_5" />
+    <child link="Arm_1_link_6" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_1_link_7">
+    <inertial>
+      <origin xyz="2.5313E-14 -3.4195E-14 0.10536" rpy="0 0 0" />
+      <mass value="8.2533" />
+      <inertia ixx="0.034881" ixy="-8.3248E-21" ixz="-8.2448E-18" iyy="0.034881" iyz="-4.2721E-18" izz="0.0063728" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_7.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.65098 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_1_link_7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_1_link_6_2_Arm_1_link_7" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="1.5708 0 3.1416" />
+    <parent link="Arm_1_link_6" />
+    <child link="Arm_1_link_7" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_1">
+    <inertial>
+      <origin xyz="-7.095E-09 0.013631 0.13304" rpy="0 0 0" />
+      <mass value="39.618" />
+      <inertia ixx="0.30554" ixy="-5.1688E-08" ixz="1.649E-08" iyy="0.25403" iyz="-0.030757" izz="0.15563" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_1.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="base2Arm_2_link_1" type="continuous">
+    <origin xyz="-0.8 -0.8 2.1" rpy="0 0 0" />
+    <parent link="base_link" />
+    <child link="Arm_2_link_1" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_2">
+    <inertial>
+      <origin xyz="1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="3.0364E-18" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_2.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.9098 0.44314 0.031373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_1_2_Arm_2_link_2" type="continuous">
+    <origin xyz="0 0.15 0.19" rpy="-1.5708 -1.5708 0" />
+    <parent link="Arm_2_link_1" />
+    <child link="Arm_2_link_2" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_3">
+    <inertial>
+      <origin xyz="8.265E-10 0.014022 0.93555" rpy="0 0 0" />
+      <mass value="17.88" />
+      <inertia ixx="1.55" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="1.53" iyz="4.3977E-17" izz="0.041337" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_3.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_2_2_Arm_2_link_3" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="1.5708 0 -3.1416" />
+    <parent link="Arm_2_link_2" />
+    <child link="Arm_2_link_3" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_4">
+    <inertial>
+      <origin xyz="1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="-1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="-4.0422E-17" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_4.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="1 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_3_2_Arm_2_link_4" type="continuous">
+    <origin xyz="0 0.1 1.08" rpy="-1.5708 0 0" />
+    <parent link="Arm_2_link_3" />
+    <child link="Arm_2_link_4" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_5">
+    <inertial>
+      <origin xyz="1.1787E-10 0.10442 1.0627" rpy="0 0 0" />
+      <mass value="17.965" />
+      <inertia ixx="1.3" ixy="-2.4326E-10" ixz="-3.2858E-10" iyy="1.17" iyz="0.2" izz="0.13" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_5.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_4_2_Arm_2_link_5" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="-1.5708 -1.5708 0" />
+    <parent link="Arm_2_link_4" />
+    <child link="Arm_2_link_5" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_6">
+    <inertial>
+      <origin xyz="-1.1006E-09 0.018673 0.08" rpy="0 0 0" />
+      <mass value="13.427" />
+      <inertia ixx="0.043493" ixy="1.1453E-09" ixz="-2.663E-09" iyy="0.031896" iyz="1.2377E-17" izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_6.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_5_2_Arm_2_link_6" type="continuous">
+    <origin xyz="0 0.08 1.26" rpy="1.5708 -1.5708 0" />
+    <parent link="Arm_2_link_5" />
+    <child link="Arm_2_link_6" />
+    <axis xyz="0 0 1" />
+  </joint>
+  <link name="Arm_2_link_7">
+    <inertial>
+      <origin xyz="5.7732E-14 1.1147E-13 0.10536" rpy="0 0 0" />
+      <mass value="8.2533" />
+      <inertia ixx="0.034881" ixy="2.1867E-21" ixz="-6.0166E-18" iyy="0.034881" iyz="-1.023E-18" izz="0.0063728" />
+    </inertial>
+    <visual>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_7.STL" />
+      </geometry>
+      <material name="">
+        <color rgba="0.65098 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin xyz="0 0 0" rpy="0 0 0" />
+      <geometry>
+        <mesh filename="package://mnplt_sim/model/dual_arm_spacerobot/meshes/Arm_2_link_7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="Arm_2_link_6_2_Arm_2_link_7" type="continuous">
+    <origin xyz="0 0.1 0.08" rpy="1.5708 0 3.1416" />
+    <parent link="Arm_2_link_6" />
+    <child link="Arm_2_link_7" />
+    <axis xyz="0 0 1" />
+  </joint>
+</robot>

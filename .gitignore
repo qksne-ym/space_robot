@@ -1,0 +1,43 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.egg-info/
+
+# Generated C++ files and unpacked native dependencies
+/build/
+/build-raw/
+/deps/
+/vision_grasp/evaluation/fonts/
+/vision_grasp/sim/gl/usr/
+/vision_grasp/sim/gl/etc/
+*.deb
+*.o
+*.so
+*.so.*
+
+# Local runs and exports. Published reference files are already tracked.
+/logs/
+/runs/
+/staged_vision_runs/
+/vision_grasp/results/*
+/*.zip
+/*.tar.gz
+/*.bundle
+MUJOCO_LOG.TXT
+core
+core.[0-9]*
+
+# Editor and local settings
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+*.swp
+*~

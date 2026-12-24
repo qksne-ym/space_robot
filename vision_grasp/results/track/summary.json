@@ -1,0 +1,160 @@
+{
+  "success": true,
+  "failure": [],
+  "config": {
+    "mode": "mock",
+    "episode": "sim01",
+    "seed": 7,
+    "velocity": [
+      0.0,
+      0.005,
+      0.001
+    ],
+    "rotation": [
+      0.003,
+      0.001,
+      0.006
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hz": 20.0,
+    "delay": 0.05,
+    "jitter": 0.0,
+    "drop": 0.0,
+    "occlusions": [],
+    "pos_std": 0.0003,
+    "rot_std": 0.0005235987755982988,
+    "kind": "body",
+    "frame": "base",
+    "timeout": 42.0,
+    "hold": 5.0,
+    "push": 2.0,
+    "endpoint": "tcp://127.0.0.1:5559",
+    "publish": "",
+    "replay": "",
+    "realtime": false,
+    "viewer": false,
+    "depth": 0.0275534,
+    "substeps": 1,
+    "task": "track",
+    "detail": true,
+    "out": "vision_grasp/results/track",
+    "max_attempts": 2,
+    "min_force": 0.45,
+    "nominal_force": 4.0,
+    "max_force": 16.0,
+    "sample_s": 0.005,
+    "calibration": "",
+    "extended": false
+  },
+  "events": [
+    {
+      "t": 0.4,
+      "stage": "TURN",
+      "reason": "dual IK and sampled clearance passed"
+    },
+    {
+      "t": 5.805,
+      "stage": "MATCH",
+      "reason": "wrist turn completed"
+    },
+    {
+      "t": 9.005,
+      "stage": "SYNC",
+      "reason": "moving pre-grasp"
+    },
+    {
+      "t": 11.005,
+      "stage": "DONE",
+      "reason": "synchronized at standoff"
+    }
+  ],
+  "sim_s": 11.005,
+  "wall_s": 3.4509,
+  "attempts": 0,
+  "first_contact_s": null,
+  "hold_s": 0.0,
+  "six_pad_s": 0.0,
+  "longest_dropout_s": 0.0,
+  "max_slip_mm": 0.0,
+  "max_rotation_drift_deg": 0.0,
+  "peak_normal_N": 0.0,
+  "first_100ms_sum_normal_impulse_Ns": 0.0,
+  "min_hold_N": null,
+  "test_impulse_Ns": 0.0,
+  "max_base_deg": 1.32189,
+  "peak_servo_Nm": 1.50617,
+  "min_joint_margin_rad": 0.8724,
+  "min_predicted_clearance_mm": 4.0919,
+  "unexpected_contacts": [],
+  "qp_brakes": 0,
+  "planning_updates": 214,
+  "intercepts": 1,
+  "max_rate_reference_rad_s": 1.18694,
+  "receiver": {
+    "received": 220,
+    "accepted": 220
+  },
+  "pose_error_mm": {
+    "p50": 0.17413,
+    "p95": 0.39725,
+    "p99": 0.89312,
+    "max": 1.284
+  },
+  "pose_error_deg": {
+    "p50": 0.01874,
+    "p95": 0.03302,
+    "p99": 0.06928,
+    "max": 0.10862
+  },
+  "estimate_age_ms": {
+    "p50": 70.0,
+    "p95": 95.0,
+    "p99": 95.0,
+    "max": 95.0
+  },
+  "control_physics_ms": {
+    "p50": 1.34373,
+    "p95": 2.4343,
+    "p99": 2.85562,
+    "max": 10.52472
+  },
+  "planning_ms": {
+    "p50": 0.81858,
+    "p95": 0.88024,
+    "p99": 0.93901,
+    "max": 8.3667
+  },
+  "compute_overrun_fraction": 0.0009082652134423251,
+  "realtime_miss_ticks": 0,
+  "arrival_latency_ms": {
+    "p50": 50.0,
+    "p95": 50.0,
+    "p99": 50.0,
+    "max": 50.0
+  },
+  "published_images": 0,
+  "dropped_images": 0,
+  "malformed_packets": 0,
+  "total_tick_ms": {
+    "p50": 1.53507,
+    "p95": 2.73253,
+    "p99": 3.17551,
+    "max": 10.83168
+  },
+  "acquisition_ms": {
+    "p50": 0.00487,
+    "p95": 0.09942,
+    "p99": 0.11889,
+    "max": 0.25639
+  },
+  "exposure_to_command_ms": {
+    "p50": 73.64603,
+    "p95": 95.96086,
+    "p99": 96.42795,
+    "max": 96.49488
+  }
+}

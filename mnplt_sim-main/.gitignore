@@ -1,0 +1,9 @@
+.vscode/
+bin/
+build/
+
+src/*_api.cc
+
+src/test*
+
+include/*_api.h

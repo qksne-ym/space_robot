@@ -1,0 +1,196 @@
+{
+  "success": true,
+  "failure": [],
+  "config": {
+    "mode": "mock",
+    "episode": "sim01",
+    "seed": 7,
+    "velocity": [
+      0.0,
+      0.005,
+      0.001
+    ],
+    "rotation": [
+      0.003,
+      0.001,
+      0.006
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hz": 10.0,
+    "delay": 0.15,
+    "jitter": 0.0,
+    "drop": 0.0,
+    "occlusions": [
+      [
+        13.0,
+        13.5
+      ],
+      [
+        21.0,
+        21.5
+      ]
+    ],
+    "pos_std": 0.0003,
+    "rot_std": 0.0005235987755982988,
+    "kind": "disk",
+    "frame": "camera_optical",
+    "timeout": 42.0,
+    "hold": 5.0,
+    "push": 2.0,
+    "endpoint": "tcp://127.0.0.1:5559",
+    "publish": "",
+    "replay": "",
+    "realtime": false,
+    "viewer": false,
+    "depth": 0.0275534,
+    "substeps": 1,
+    "task": "grasp",
+    "detail": true,
+    "out": "vision_grasp/results/loss",
+    "max_attempts": 2,
+    "min_force": 0.45,
+    "nominal_force": 4.0,
+    "max_force": 16.0,
+    "sample_s": 0.005,
+    "calibration": "",
+    "extended": false
+  },
+  "events": [
+    {
+      "t": 0.85,
+      "stage": "TURN",
+      "reason": "dual IK and sampled clearance passed"
+    },
+    {
+      "t": 6.255,
+      "stage": "MATCH",
+      "reason": "wrist turn completed"
+    },
+    {
+      "t": 9.455,
+      "stage": "SYNC",
+      "reason": "moving pre-grasp"
+    },
+    {
+      "t": 9.705,
+      "stage": "APPROACH",
+      "reason": "matched velocities"
+    },
+    {
+      "t": 13.26,
+      "stage": "LOST",
+      "reason": "measurement too old"
+    },
+    {
+      "t": 13.85,
+      "stage": "APPROACH",
+      "reason": "resume with limited advance"
+    },
+    {
+      "t": 20.485,
+      "stage": "CLOSE",
+      "reason": "relative position, velocity and uncertainty passed"
+    },
+    {
+      "t": 21.47,
+      "stage": "HOLD",
+      "reason": "six pads carry load"
+    },
+    {
+      "t": 26.47,
+      "stage": "DONE",
+      "reason": "hold completed"
+    }
+  ],
+  "sim_s": 26.47,
+  "wall_s": 9.4577,
+  "attempts": 1,
+  "first_contact_s": 21.17,
+  "hold_s": 5.0,
+  "six_pad_s": 5.0,
+  "longest_dropout_s": 0.0,
+  "max_slip_mm": 0.14512,
+  "max_rotation_drift_deg": 0.1716,
+  "peak_normal_N": 4.0354,
+  "first_100ms_sum_normal_impulse_Ns": 0.779722,
+  "min_hold_N": 3.63139,
+  "test_impulse_Ns": 0.3,
+  "max_base_deg": 1.49807,
+  "peak_servo_Nm": 2.32359,
+  "min_joint_margin_rad": 0.87456,
+  "min_predicted_clearance_mm": 2.4177,
+  "unexpected_contacts": [],
+  "qp_brakes": 0,
+  "planning_updates": 496,
+  "intercepts": 1,
+  "max_rate_reference_rad_s": 1.18777,
+  "receiver": {
+    "received": 264,
+    "accepted": 254,
+    "invalid": 10,
+    "rejected": 10
+  },
+  "pose_error_mm": {
+    "p50": 0.23238,
+    "p95": 0.48419,
+    "p99": 0.82332,
+    "max": 1.88336
+  },
+  "pose_error_deg": {
+    "p50": 0.01941,
+    "p95": 0.04081,
+    "p99": 0.05291,
+    "max": 0.2535
+  },
+  "estimate_age_ms": {
+    "p50": 200.0,
+    "p95": 245.0,
+    "p99": 615.0,
+    "max": 745.0
+  },
+  "control_physics_ms": {
+    "p50": 1.50031,
+    "p95": 2.59912,
+    "p99": 3.51933,
+    "max": 11.96551
+  },
+  "planning_ms": {
+    "p50": 0.84715,
+    "p95": 1.08741,
+    "p99": 1.16254,
+    "max": 7.97644
+  },
+  "compute_overrun_fraction": 0.00037771482530689327,
+  "realtime_miss_ticks": 0,
+  "arrival_latency_ms": {
+    "p50": 150.0,
+    "p95": 150.0,
+    "p99": 150.0,
+    "max": 150.0
+  },
+  "published_images": 0,
+  "dropped_images": 0,
+  "malformed_packets": 0,
+  "total_tick_ms": {
+    "p50": 1.70814,
+    "p95": 2.83167,
+    "p99": 3.81889,
+    "max": 12.22222
+  },
+  "acquisition_ms": {
+    "p50": 0.00501,
+    "p95": 0.02224,
+    "p99": 0.18163,
+    "max": 0.23851
+  },
+  "exposure_to_command_ms": {
+    "p50": 201.99115,
+    "p95": 246.4379,
+    "p99": 615.9524,
+    "max": 746.5669
+  }
+}

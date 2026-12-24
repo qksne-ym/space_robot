@@ -1,0 +1,4 @@
+direct: nominal turn endpoint 0.10 m before each disk center
+t=0.000 s  errors to final setpoints (mm): [566.26808859 840.49782515]  axis (deg): [168.49521793 168.58647026]
+Contact at 5.925 s between left_finger1_pad and target_left_capture_disk
+Direct test stopped at first contact. No grasp attempted.

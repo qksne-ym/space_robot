@@ -1,0 +1,47 @@
+=================================================================
+==5668==ERROR: AddressSanitizer: heap-buffer-overflow on address 0x6040000000c8 at pc 0x000000407175 bp 0x7fff676ec3f0 sp 0x7fff676ec3e0
+READ of size 8 at 0x6040000000c8 thread T0
+    #0 0x407174 in main mnplt_sim-main/src/main.cc:73
+    #1 0x7f5933fe3d8f  (/usr/lib/x86_64-linux-gnu/libc.so.6+0x29d8f)
+    #2 0x7f5933fe3e3f in __libc_start_main (/usr/lib/x86_64-linux-gnu/libc.so.6+0x29e3f)
+    #3 0x404f54 in _start (./build/check_asan+0x404f54)
+
+0x6040000000c8 is located 8 bytes to the right of 48-byte region [0x604000000090,0x6040000000c0)
+allocated by thread T0 here:
+    #0 0x7f59345e51e7 in operator new(unsigned long) ../../../../src/libsanitizer/asan/asan_new_delete.cpp:99
+    #1 0x462ba9 in std::vector<Eigen::Matrix<double, 2, 1, 0, 2, 1>, std::allocator<Eigen::Matrix<double, 2, 1, 0, 2, 1> > >::_M_default_append(unsigned long) (./build/check_asan+0x462ba9)
+
+SUMMARY: AddressSanitizer: heap-buffer-overflow mnplt_sim-main/src/main.cc:73 in main
+Shadow bytes around the buggy address:
+  0x0c087fff7fc0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c087fff7fd0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c087fff7fe0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c087fff7ff0: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0x0c087fff8000: fa fa fd fd fd fd fd fa fa fa 00 00 00 00 00 fa
+=>0x0c087fff8010: fa fa 00 00 00 00 00 00 fa[fa]fd fd fd fd fd fa
+  0x0c087fff8020: fa fa fd fd fd fd fd fd fa fa fd fd fd fd fd fd
+  0x0c087fff8030: fa fa fd fd fd fd fd fd fa fa fa fa fa fa fa fa
+  0x0c087fff8040: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c087fff8050: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+  0x0c087fff8060: fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa fa
+Shadow byte legend (one shadow byte represents 8 application bytes):
+  Addressable:           00
+  Partially addressable: 01 02 03 04 05 06 07 
+  Heap left redzone:       fa
+  Freed heap region:       fd
+  Stack left redzone:      f1
+  Stack mid redzone:       f2
+  Stack right redzone:     f3
+  Stack after return:      f5
+  Stack use after scope:   f8
+  Global redzone:          f9
+  Global init order:       f6
+  Poisoned by user:        f7
+  Container overflow:      fc
+  Array cookie:            ac
+  Intra object redzone:    bb
+  ASan internal:           fe
+  Left alloca redzone:     ca
+  Right alloca redzone:    cb
+  Shadow gap:              cc
+==5668==ABORTING

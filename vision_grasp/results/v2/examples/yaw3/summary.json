@@ -1,0 +1,202 @@
+{
+  "success": false,
+  "failure": [
+    "no full path: turn IK",
+    "insufficient verified six-pad hold",
+    "disturbance not completed"
+  ],
+  "config": {
+    "mode": "mock",
+    "episode": "sim01",
+    "seed": 0,
+    "velocity": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rotation": [
+      0.0,
+      0.0,
+      0.05235987755982989
+    ],
+    "offset": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hz": 20.0,
+    "delay": 0.05,
+    "jitter": 0.0,
+    "drop": 0.0,
+    "occlusions": [],
+    "pos_std": 0.0003,
+    "rot_std": 0.0005235988,
+    "kind": "body",
+    "frame": "base",
+    "timeout": 42.0,
+    "hold": 5.0,
+    "push": 2.0,
+    "endpoint": "tcp://127.0.0.1:5559",
+    "publish": "",
+    "replay": "",
+    "realtime": false,
+    "viewer": false,
+    "depth": 0.0275534,
+    "substeps": 1,
+    "task": "grasp",
+    "detail": true,
+    "out": "vision_grasp/results/v2/examples/yaw3",
+    "max_attempts": 2,
+    "min_force": 0.45,
+    "nominal_force": 4.0,
+    "max_force": 16.0,
+    "sample_s": 0.005,
+    "calibration": "",
+    "extended": false
+  },
+  "events": [
+    {
+      "t": 0.4,
+      "stage": "PLAN",
+      "reason": "search prospective capture times"
+    },
+    {
+      "t": 1.8,
+      "stage": "SEARCH",
+      "reason": "refresh prediction after infeasible window"
+    },
+    {
+      "t": 1.805,
+      "stage": "PLAN",
+      "reason": "search prospective capture times"
+    },
+    {
+      "t": 3.205,
+      "stage": "ABORT",
+      "reason": "no full path: turn IK"
+    }
+  ],
+  "sim_s": 3.205,
+  "wall_s": 1.3092,
+  "attempts": 0,
+  "first_contact_s": null,
+  "hold_s": 0.0,
+  "six_pad_s": 0.0,
+  "longest_dropout_s": 0.0,
+  "max_slip_mm": 0.0,
+  "max_rotation_drift_deg": 0.0,
+  "peak_normal_N": 0.0,
+  "first_100ms_sum_normal_impulse_Ns": 0.0,
+  "min_hold_N": null,
+  "test_impulse_Ns": 0.0,
+  "max_base_deg": 0.0,
+  "peak_servo_Nm": 0.0,
+  "min_joint_margin_rad": 1.2051,
+  "min_predicted_clearance_mm": null,
+  "unexpected_contacts": [],
+  "qp_brakes": 0,
+  "planning_updates": 0,
+  "intercepts": 0,
+  "max_rate_reference_rad_s": 0.0,
+  "receiver": {
+    "received": 64,
+    "accepted": 64
+  },
+  "pose_error_mm": {
+    "p50": 0.24175,
+    "p95": 0.56849,
+    "p99": 1.0334,
+    "max": 1.34571
+  },
+  "pose_error_deg": {
+    "p50": 0.01741,
+    "p95": 0.07824,
+    "p99": 0.21666,
+    "max": 0.25408
+  },
+  "estimate_age_ms": {
+    "p50": 70.0,
+    "p95": 95.0,
+    "p99": 95.0,
+    "max": 95.0
+  },
+  "control_physics_ms": {
+    "p50": 0.99032,
+    "p95": 2.0662,
+    "p99": 3.06218,
+    "max": 214.70983
+  },
+  "planning_ms": {},
+  "compute_overrun_fraction": 0.00778816199376947,
+  "realtime_miss_ticks": 0,
+  "arrival_latency_ms": {
+    "p50": 50.0,
+    "p95": 50.0,
+    "p99": 50.0,
+    "max": 50.0
+  },
+  "published_images": 0,
+  "dropped_images": 0,
+  "malformed_packets": 0,
+  "total_tick_ms": {
+    "p50": 1.22669,
+    "p95": 2.44001,
+    "p99": 3.43601,
+    "max": 215.00596
+  },
+  "acquisition_ms": {
+    "p50": 0.00449,
+    "p95": 0.10159,
+    "p99": 0.11834,
+    "max": 0.17503
+  },
+  "exposure_to_command_ms": {
+    "p50": 75.83226,
+    "p95": 95.88282,
+    "p99": 96.13506,
+    "max": 264.61193
+  },
+  "tactile_updates": 0,
+  "max_tactile_update_mm": 0.0,
+  "variant": "full",
+  "planning_jobs": [
+    {
+      "request_s": 0.4,
+      "attempted": 24,
+      "kinematic": 0,
+      "rejected": {
+        "turn clearance": 3,
+        "discontinuous IK": 3,
+        "future mobility": 5,
+        "turn IK": 13
+      },
+      "finalists": [],
+      "selected": null,
+      "computation_ms": 212.229,
+      "delivery_s": 1.8
+    },
+    {
+      "request_s": 1.805,
+      "attempted": 24,
+      "kinematic": 0,
+      "rejected": {
+        "turn IK": 15,
+        "discontinuous IK": 2,
+        "turn clearance": 7
+      },
+      "finalists": [],
+      "selected": null,
+      "computation_ms": 187.23,
+      "delivery_s": 3.205
+    }
+  ],
+  "async_planning": false,
+  "min_approach_sigma": null,
+  "gradient_updates": 0,
+  "forecast_checks": 0,
+  "pause_ticks": 0,
+  "realign_ticks": 0,
+  "mpc_updates": 0,
+  "max_approach_radial_mm": 0.0,
+  "early_contact": false
+}

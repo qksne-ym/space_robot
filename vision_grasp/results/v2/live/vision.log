@@ -1,0 +1,5 @@
+RGB-D SUB tcp://127.0.0.1:5560 -> poses PUB tcp://127.0.0.1:5559
+100/100 valid, latest frame 101
+200/200 valid, latest frame 201
+300/300 valid, latest frame 301
+{"images": 365, "valid": 365, "malformed": 0}

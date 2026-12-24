@@ -1,0 +1,25 @@
+SC_3DoF.urdf skipped: unsafe logging with <4 active joints. See asan.log
+mnplt_sim-main/model/dual_arm_spacerobot/urdf/dual_arm_spacerobot.urdf active joints: 14 
+        qm: 2000 steps, first nonfinite=None, last=2,0.00113791,0.0162589,0.138822,-0.018741,0.0833606,0.00416276,0.00101445,-4.95831e-05,8.53684e-05,-3.92368e-05,-0.000106067,6.75702e-05,-4.26758e-05,9.46041e-08
+       com: 2000 steps, first nonfinite=None, last=2,0.000000093024,-1.91667550512e-08,0.175495904825
+  base_pos: 2000 steps, first nonfinite=None, last=2,-1.18085e-05,0.000103961,0.00011285
+       act: 2000 steps, first nonfinite=None, last=2,0.00112239,0.0178795,0.139045,-0.0187495
+    ee_pos: 2000 steps, first nonfinite=None, last=2,-0.979975,-0.59526,1.26551
+mnplt_sim-main/model/manipulator/manipulator.urdf active joints: 4 
+        qm: 2000 steps, first nonfinite=None, last=2,-0.0368211,0.0313696,0.0842153,-0.0173272
+       com: 2000 steps, first nonfinite=None, last=2,0.079496609274,4.14204468044e-07,-7.9314708695e-15
+  base_pos: 2000 steps, first nonfinite=None, last=2,5.27359e-05,0.000353493,-7.30311e-12
+       act: 2000 steps, first nonfinite=None, last=2,-0.0366727,0.0324453,0.0848869,-0.0172829
+    ee_pos: 2000 steps, first nonfinite=None, last=2,3.26425,0.0433974,3.01938e-10
+mnplt_sim-main/model/robot.urdf active joints: 7 
+        qm: 2000 steps, first nonfinite=None, last=2,-0.00358446,0.00949734,0.0646519,-0.011783,0.0258085,-0.00465286,0.000651476
+       com: 2000 steps, first nonfinite=None, last=2,-0.028149947155,-0.0185008224632,0.119019046595
+  base_pos: 2000 steps, first nonfinite=None, last=2,6.03772e-05,-9.40948e-05,-9.65988e-05
+       act: 2000 steps, first nonfinite=None, last=2,-0.00359379,0.011137,0.0649698,-0.0118444
+    ee_pos: 2000 steps, first nonfinite=None, last=2,-0.409069,0.386931,1.27854
+mnplt_sim-main/model/whole_model/spacerobot/urdf/spacerobot.urdf active joints: 14 
+        qm: 2000 steps, first nonfinite=None, last=2,0.00128425,0.0143694,0.128877,-0.018515,0.0931229,0.00296881,0.000671299,-8.25026e-05,8.76342e-05,-0.00011676,-9.74326e-05,0.000167598,-5.86063e-05,-2.58732e-06
+       com: 2000 steps, first nonfinite=None, last=2,0.000000130841,2.07740583015e-08,0.207982168723
+  base_pos: 2000 steps, first nonfinite=None, last=2,-1.38323e-05,0.000162692,0.000112573
+       act: 2000 steps, first nonfinite=None, last=2,0.00127197,0.0159844,0.129015,-0.0185209
+    ee_pos: 2000 steps, first nonfinite=None, last=2,-0.979972,-0.595487,1.26555

@@ -1,0 +1,4 @@
+['default'] time 15.0 contacts in steps 0 warnings [0 0 0 0 0 0 0] left_joint2 [0.2]
+['--demo'] time 15.0 contacts in steps 0 warnings [0 0 0 0 0 0 0] left_joint2 [-0.0781118]
+['--folded'] time 15.0 contacts in steps 0 warnings [0 0 0 0 0 0 0] left_joint2 [0.2]
+['--demo', '--folded'] time 15.0 contacts in steps 0 warnings [0 0 0 0 0 0 0] left_joint2 [-0.0781118]

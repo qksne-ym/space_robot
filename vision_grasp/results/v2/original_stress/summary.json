@@ -1,0 +1,3227 @@
+{
+  "v10": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": 0.95,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.0856465,
+        "p95": 0.08752705,
+        "max": 0.087736
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.5503,
+        "p95": 0.59746,
+        "max": 0.6027
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.0245,
+        "p95": 4.0260750000000005,
+        "max": 4.02625
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.123915,
+        "p95": 0.1601445,
+        "max": 0.16417
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.035,
+        "p95": 13.093499999999999,
+        "max": 13.1
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.3525,
+        "p95": 12.41775,
+        "max": 12.425
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4025,
+        "max": 18.41
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4025,
+        "max": 18.41
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.851575,
+        "p95": 1.8534335,
+        "max": 1.85364
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.88496,
+        "p95": 0.931409,
+        "max": 0.93657
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.6811894999999999,
+        "p95": 0.77329595,
+        "max": 0.78353
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "elbow1": 1,
+        "wrist": 1
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "future mobility": 4,
+        "discontinuous IK": 2,
+        "turn clearance": 2
+      }
+    }
+  },
+  "v20": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": 0.9,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1187435,
+        "p95": 0.11913544999999999,
+        "max": 0.119179
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.7351,
+        "p95": 0.7540899999999999,
+        "max": 0.7562
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.024324999999999,
+        "p95": 4.0247345,
+        "max": 4.02478
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.14801,
+        "p95": 0.17591900000000002,
+        "max": 0.17902
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.19,
+        "p95": 13.2125,
+        "max": 13.215
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.5075,
+        "p95": 12.53675,
+        "max": 12.54
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.5,
+        "p95": 18.535999999999998,
+        "max": 18.54
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.5,
+        "p95": 18.535999999999998,
+        "max": 18.54
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.910945,
+        "p95": 1.9150985,
+        "max": 1.91556
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.503825,
+        "p95": 0.5040095,
+        "max": 0.50403
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.6790525,
+        "p95": 0.76933285,
+        "max": 0.779364
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "right_fold": 2
+      },
+      "rejected_candidates": {
+        "future mobility": 19,
+        "discontinuous IK": 9,
+        "turn bounds": 6,
+        "turn clearance": 2,
+        "rollout contact or warning": 1,
+        "turn IK": 1
+      }
+    }
+  },
+  "yaw1": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": 0.9,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.11097850000000001,
+        "p95": 0.11458615000000001,
+        "max": 0.114987
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.5733999999999999,
+        "p95": 0.5911299999999999,
+        "max": 0.5931
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.02915,
+        "p95": 4.031823,
+        "max": 4.03212
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.21772,
+        "p95": 0.227395,
+        "max": 0.22847
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.1975,
+        "p95": 13.222249999999999,
+        "max": 13.225
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.5175,
+        "p95": 12.54225,
+        "max": 12.545
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.5075,
+        "p95": 18.53225,
+        "max": 18.535
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.5075,
+        "p95": 18.53225,
+        "max": 18.535
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 2.2074949999999998,
+        "p95": 2.3550905,
+        "max": 2.37149
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.610905,
+        "p95": 0.8213385,
+        "max": 0.84472
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.6305535,
+        "p95": 0.6327823499999999,
+        "max": 0.63303
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "dual_fold": 1,
+        "left_fold": 1
+      },
+      "rejected_candidates": {
+        "discontinuous IK": 15,
+        "turn clearance": 9,
+        "turn bounds": 6,
+        "future mobility": 3,
+        "turn IK": 2
+      }
+    }
+  },
+  "yaw3": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "counts": {
+      "success": 0,
+      "early_contact": 0,
+      "aborted": 2,
+      "clean_abort": 2,
+      "timeout": 0,
+      "safe_refusal": 2,
+      "unexpected": 0,
+      "contacted": 0,
+      "closed": 0
+    },
+    "rates": {
+      "success": 0.0,
+      "early_contact": 0.0,
+      "aborted": 1.0,
+      "clean_abort": 1.0,
+      "timeout": 0.0,
+      "safe_refusal": 1.0,
+      "unexpected": 0.0,
+      "contacted": 0.0,
+      "closed": 0.0
+    },
+    "ci95": {
+      "success": [
+        0.0,
+        0.6576197724933469
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "clean_abort": [
+        0.3423802275066531,
+        1.0
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.3423802275066531,
+        1.0
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "closed": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_approach_radial_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "pause_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "peak_normal_N": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_slip_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "first_contact_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "close_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 3.205,
+        "p95": 3.205,
+        "max": 3.205
+      },
+      "success_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 1.2051,
+        "p95": 1.2051,
+        "max": 1.2051
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    "failed_seeds": [
+      0,
+      1
+    ],
+    "failures": {
+      "trigger_stage": {
+        "PLAN": 2
+      },
+      "trigger": {
+        "no full path: turn IK": 2
+      },
+      "terminal": {
+        "no full path: turn IK": 2
+      }
+    },
+    "planning": {
+      "jobs": 4,
+      "no_candidate": 4,
+      "discarded": 0,
+      "selected_branches": {},
+      "rejected_candidates": {
+        "turn IK": 56,
+        "turn clearance": 20,
+        "discontinuous IK": 13,
+        "future mobility": 7
+      }
+    }
+  },
+  "noise1": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": 0.95,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.124494,
+        "p95": 0.1245156,
+        "max": 0.124518
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.7764,
+        "p95": 0.81033,
+        "max": 0.8141
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.036745,
+        "p95": 4.0368305,
+        "max": 4.03684
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.17325000000000002,
+        "p95": 0.18956699999999999,
+        "max": 0.19138
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.4675,
+        "p95": 13.52375,
+        "max": 13.53
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.7875,
+        "p95": 12.84375,
+        "max": 12.85
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.785,
+        "p95": 18.843500000000002,
+        "max": 18.85
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.785,
+        "p95": 18.843500000000002,
+        "max": 18.85
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.4555449999999999,
+        "p95": 1.5150035,
+        "max": 1.52161
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.8807499999999999,
+        "p95": 0.895204,
+        "max": 0.89681
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.6500645,
+        "p95": 0.6543723499999999,
+        "max": 0.654851
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 6,
+        "turn IK": 2
+      }
+    }
+  },
+  "noise5": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1110715,
+        "p95": 0.12521545,
+        "max": 0.126787
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 2.74885,
+        "p95": 2.9497750000000003,
+        "max": 2.9721
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.086405,
+        "p95": 4.0932855,
+        "max": 4.09405
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.792215,
+        "p95": 1.1164355,
+        "max": 1.15246
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 21.1025,
+        "p95": 21.31625,
+        "max": 21.34
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 20.56,
+        "p95": 20.802999999999997,
+        "max": 20.83
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 26.5875,
+        "p95": 26.83275,
+        "max": 26.86
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 26.5875,
+        "p95": 26.83275,
+        "max": 26.86
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.9195149999999999,
+        "p95": 2.1727524999999996,
+        "max": 2.20089
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.51356,
+        "p95": 0.5891149999999999,
+        "max": 0.59751
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.143266,
+        "p95": 0.1658083,
+        "max": 0.168313
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "left_fold": 1,
+        "random1": 1
+      },
+      "rejected_candidates": {
+        "turn clearance": 23,
+        "turn bounds": 6,
+        "turn IK": 2
+      }
+    }
+  },
+  "unreachable": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "counts": {
+      "success": 0,
+      "early_contact": 0,
+      "aborted": 2,
+      "clean_abort": 2,
+      "timeout": 0,
+      "safe_refusal": 2,
+      "unexpected": 0,
+      "contacted": 0,
+      "closed": 0
+    },
+    "rates": {
+      "success": 0.0,
+      "early_contact": 0.0,
+      "aborted": 1.0,
+      "clean_abort": 1.0,
+      "timeout": 0.0,
+      "safe_refusal": 1.0,
+      "unexpected": 0.0,
+      "contacted": 0.0,
+      "closed": 0.0
+    },
+    "ci95": {
+      "success": [
+        0.0,
+        0.6576197724933469
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "clean_abort": [
+        0.3423802275066531,
+        1.0
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.3423802275066531,
+        1.0
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "closed": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    "goal": null,
+    "negative_control": true,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_approach_radial_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "pause_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "peak_normal_N": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_slip_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "first_contact_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "close_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 0.2,
+        "p95": 0.2,
+        "max": 0.2
+      },
+      "success_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 1.2051,
+        "p95": 1.2051,
+        "max": 1.2051
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    "failed_seeds": [
+      0,
+      1
+    ],
+    "failures": {
+      "trigger_stage": {
+        "SEARCH": 2
+      },
+      "trigger": {
+        "outside servicer reach": 2
+      },
+      "terminal": {
+        "outside servicer reach": 2
+      }
+    },
+    "planning": {
+      "jobs": 0,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {},
+      "rejected_candidates": {}
+    }
+  },
+  "blind": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "counts": {
+      "success": 0,
+      "early_contact": 0,
+      "aborted": 2,
+      "clean_abort": 2,
+      "timeout": 0,
+      "safe_refusal": 2,
+      "unexpected": 0,
+      "contacted": 0,
+      "closed": 0
+    },
+    "rates": {
+      "success": 0.0,
+      "early_contact": 0.0,
+      "aborted": 1.0,
+      "clean_abort": 1.0,
+      "timeout": 0.0,
+      "safe_refusal": 1.0,
+      "unexpected": 0.0,
+      "contacted": 0.0,
+      "closed": 0.0
+    },
+    "ci95": {
+      "success": [
+        0.0,
+        0.6576197724933469
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "clean_abort": [
+        0.3423802275066531,
+        1.0
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.3423802275066531,
+        1.0
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "closed": [
+        0.0,
+        0.6576197724933469
+      ]
+    },
+    "goal": null,
+    "negative_control": true,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_approach_radial_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "pause_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "peak_normal_N": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_slip_mm": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "first_contact_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "close_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 0.85,
+        "p95": 0.85,
+        "max": 0.85
+      },
+      "success_s": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 1.2051,
+        "p95": 1.2051,
+        "max": 1.2051
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 0,
+        "p50": null,
+        "p95": null,
+        "max": null
+      }
+    },
+    "failed_seeds": [
+      0,
+      1
+    ],
+    "failures": {
+      "trigger_stage": {
+        "SEARCH": 2
+      },
+      "trigger": {
+        "no initial observations": 2
+      },
+      "terminal": {
+        "no initial observations": 2
+      }
+    },
+    "planning": {
+      "jobs": 0,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {},
+      "rejected_candidates": {}
+    }
+  },
+  "extended": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1245975,
+        "p95": 0.12466095,
+        "max": 0.124668
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.47725,
+        "p95": 0.517705,
+        "max": 0.5222
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.023285,
+        "p95": 4.0236045,
+        "max": 4.02364
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.114285,
+        "p95": 0.14572649999999998,
+        "max": 0.14922
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.0125,
+        "p95": 13.055250000000001,
+        "max": 13.06
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.325,
+        "p95": 12.37,
+        "max": 12.375
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.31,
+        "p95": 18.359499999999997,
+        "max": 18.365
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.31,
+        "p95": 18.359499999999997,
+        "max": 18.365
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.418975,
+        "p95": 1.4437564999999999,
+        "max": 1.44651
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.9291750000000001,
+        "p95": 0.9349755,
+        "max": 0.93562
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.751836,
+        "p95": 0.7835322,
+        "max": 0.787054
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "frequency10": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1244895,
+        "p95": 0.12452415,
+        "max": 0.124528
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.6050500000000001,
+        "p95": 0.632545,
+        "max": 0.6356
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.026565,
+        "p95": 4.0280545000000005,
+        "max": 4.02822
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.12895,
+        "p95": 0.160585,
+        "max": 0.1641
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.305,
+        "p95": 13.3095,
+        "max": 13.31
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.622499999999999,
+        "p95": 12.62475,
+        "max": 12.625
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.6075,
+        "p95": 18.60975,
+        "max": 18.61
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.6075,
+        "p95": 18.60975,
+        "max": 18.61
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.454545,
+        "p95": 1.4768694999999998,
+        "max": 1.47935
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.922455,
+        "p95": 0.9306405,
+        "max": 0.93155
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.677141,
+        "p95": 0.7077671,
+        "max": 0.71117
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 6,
+        "turn IK": 2
+      }
+    }
+  },
+  "frequency30": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.12456,
+        "p95": 0.1247013,
+        "max": 0.124717
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.48419999999999996,
+        "p95": 0.53847,
+        "max": 0.5445
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.018675,
+        "p95": 4.018724499999999,
+        "max": 4.01873
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.08434,
+        "p95": 0.086986,
+        "max": 0.08728
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.91,
+        "p95": 12.914499999999999,
+        "max": 12.915
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.2225,
+        "p95": 12.22475,
+        "max": 12.225
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.2025,
+        "p95": 18.204749999999997,
+        "max": 18.205
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.2025,
+        "p95": 18.204749999999997,
+        "max": 18.205
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.4155799999999998,
+        "p95": 1.4250209999999999,
+        "max": 1.42607
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.932975,
+        "p95": 0.9354005,
+        "max": 0.93567
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.747216,
+        "p95": 0.7817993999999999,
+        "max": 0.785642
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "ideal": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.12447,
+        "p95": 0.12447,
+        "max": 0.12447
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.3227,
+        "p95": 0.3227,
+        "max": 0.3227
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.01381,
+        "p95": 4.01381,
+        "max": 4.01381
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.05554,
+        "p95": 0.05554,
+        "max": 0.05554
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.97,
+        "p95": 12.97,
+        "max": 12.97
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.275,
+        "p95": 12.275,
+        "max": 12.275
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.25,
+        "p95": 18.25,
+        "max": 18.25
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.25,
+        "p95": 18.25,
+        "max": 18.25
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.43689,
+        "p95": 1.43689,
+        "max": 1.43689
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.90899,
+        "p95": 0.90899,
+        "max": 0.90899
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.85768,
+        "p95": 0.85768,
+        "max": 0.85768
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn clearance": 8,
+        "turn bounds": 6,
+        "turn IK": 2
+      }
+    }
+  },
+  "latency0": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.124599,
+        "p95": 0.1246611,
+        "max": 0.124668
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.46440000000000003,
+        "p95": 0.50697,
+        "max": 0.5117
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.02248,
+        "p95": 4.022894,
+        "max": 4.02294
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.111995,
+        "p95": 0.1438775,
+        "max": 0.14742
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.96,
+        "p95": 13.0005,
+        "max": 13.005
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.2725,
+        "p95": 12.31525,
+        "max": 12.32
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.2575,
+        "p95": 18.30475,
+        "max": 18.31
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.2575,
+        "p95": 18.30475,
+        "max": 18.31
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.418865,
+        "p95": 1.4438175,
+        "max": 1.44659
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.929525,
+        "p95": 0.9353525,
+        "max": 0.936
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.7501690000000001,
+        "p95": 0.7832026000000001,
+        "max": 0.786873
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "jitter": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1245205,
+        "p95": 0.12454165,
+        "max": 0.124544
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.53605,
+        "p95": 0.568585,
+        "max": 0.5722
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.026590000000001,
+        "p95": 4.028768,
+        "max": 4.02901
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.122055,
+        "p95": 0.15449549999999998,
+        "max": 0.1581
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.045000000000002,
+        "p95": 13.121500000000001,
+        "max": 13.13
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.355,
+        "p95": 12.4315,
+        "max": 12.44
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4115,
+        "max": 18.42
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4115,
+        "max": 18.42
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.4377149999999999,
+        "p95": 1.4666455,
+        "max": 1.46986
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.922755,
+        "p95": 0.9227775,
+        "max": 0.92278
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.7796645,
+        "p95": 0.78212645,
+        "max": 0.7824
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 1
+      }
+    }
+  },
+  "latency150": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1245915,
+        "p95": 0.12465765,
+        "max": 0.124665
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.5025,
+        "p95": 0.53913,
+        "max": 0.5432
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.024654999999999,
+        "p95": 4.0247494999999995,
+        "max": 4.02476
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.11778,
+        "p95": 0.14782199999999998,
+        "max": 0.15116
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.114999999999998,
+        "p95": 13.159999999999998,
+        "max": 13.165
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.4275,
+        "p95": 12.47475,
+        "max": 12.48
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.4175,
+        "p95": 18.469250000000002,
+        "max": 18.475
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.4175,
+        "p95": 18.469250000000002,
+        "max": 18.475
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.41933,
+        "p95": 1.4437559999999998,
+        "max": 1.44647
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.9284749999999999,
+        "p95": 0.9342125,
+        "max": 0.93485
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.7484165,
+        "p95": 0.7807908499999999,
+        "max": 0.784388
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "occluded": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1245975,
+        "p95": 0.12466095,
+        "max": 0.124668
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 1.47915,
+        "p95": 1.494045,
+        "max": 1.4957
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.02989,
+        "p95": 4.034192,
+        "max": 4.03467
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.11748,
+        "p95": 0.120981,
+        "max": 0.12137
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 14.559999999999999,
+        "p95": 14.5735,
+        "max": 14.575
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 13.8725,
+        "p95": 13.87925,
+        "max": 13.88
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 19.855,
+        "p95": 19.8595,
+        "max": 19.86
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 19.855,
+        "p95": 19.8595,
+        "max": 19.86
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.4764599999999999,
+        "p95": 1.489933,
+        "max": 1.49143
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.9291750000000001,
+        "p95": 0.9349755,
+        "max": 0.93562
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.7471304999999999,
+        "p95": 0.84773025,
+        "max": 0.858908
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "pitch05": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1226695,
+        "p95": 0.12304255,
+        "max": 0.123084
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.5151,
+        "p95": 0.59844,
+        "max": 0.6077
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.024184999999999,
+        "p95": 4.0247655,
+        "max": 4.02483
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.13322,
+        "p95": 0.163748,
+        "max": 0.16714
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 13.032499999999999,
+        "p95": 13.09325,
+        "max": 13.1
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.3475,
+        "p95": 12.412749999999999,
+        "max": 12.42
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4025,
+        "max": 18.41
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.335,
+        "p95": 18.4025,
+        "max": 18.41
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.9692349999999998,
+        "p95": 2.0037274999999997,
+        "max": 2.00756
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.821285,
+        "p95": 0.8268785,
+        "max": 0.8275
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.71204,
+        "p95": 0.7750336999999999,
+        "max": 0.782033
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 2,
+        "turn IK": 1
+      }
+    }
+  },
+  "roll1": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.105946,
+        "p95": 0.1063492,
+        "max": 0.106394
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.4525,
+        "p95": 0.47851,
+        "max": 0.4814
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.021140000000001,
+        "p95": 4.0228410000000006,
+        "max": 4.02303
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.113005,
+        "p95": 0.1481545,
+        "max": 0.15206
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.9625,
+        "p95": 12.96925,
+        "max": 12.97
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.2775,
+        "p95": 12.27975,
+        "max": 12.28
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.26,
+        "p95": 18.26,
+        "max": 18.26
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.26,
+        "p95": 18.26,
+        "max": 18.26
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.51481,
+        "p95": 1.55054,
+        "max": 1.55451
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.86149,
+        "p95": 0.8657739999999999,
+        "max": 0.86625
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.7110795000000001,
+        "p95": 0.77716245,
+        "max": 0.784505
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "wrist": 1,
+        "roll1": 1
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 3,
+        "turn IK": 2,
+        "future mobility": 2
+      }
+    }
+  },
+  "step2_5ms": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.1245565,
+        "p95": 0.12459565,
+        "max": 0.1246
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.45095,
+        "p95": 0.519485,
+        "max": 0.5271
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.024845,
+        "p95": 4.0254615,
+        "max": 4.02553
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.11198,
+        "p95": 0.122051,
+        "max": 0.12317
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.969999999999999,
+        "p95": 12.974499999999999,
+        "max": 12.975
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.282499999999999,
+        "p95": 12.28475,
+        "max": 12.285
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.265,
+        "p95": 18.265,
+        "max": 18.265
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.265,
+        "p95": 18.265,
+        "max": 18.265
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.4218549999999999,
+        "p95": 1.4406605,
+        "max": 1.44275
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.929035,
+        "p95": 0.9346915,
+        "max": 0.93532
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.8872074999999999,
+        "p95": 0.92073925,
+        "max": 0.924465
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  },
+  "step1ms": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "counts": {
+      "success": 2,
+      "early_contact": 0,
+      "aborted": 0,
+      "clean_abort": 0,
+      "timeout": 0,
+      "safe_refusal": 0,
+      "unexpected": 0,
+      "contacted": 2,
+      "closed": 2
+    },
+    "rates": {
+      "success": 1.0,
+      "early_contact": 0.0,
+      "aborted": 0.0,
+      "clean_abort": 0.0,
+      "timeout": 0.0,
+      "safe_refusal": 0.0,
+      "unexpected": 0.0,
+      "contacted": 1.0,
+      "closed": 1.0
+    },
+    "ci95": {
+      "success": [
+        0.3423802275066531,
+        1.0
+      ],
+      "early_contact": [
+        0.0,
+        0.6576197724933469
+      ],
+      "aborted": [
+        0.0,
+        0.6576197724933469
+      ],
+      "clean_abort": [
+        0.0,
+        0.6576197724933469
+      ],
+      "timeout": [
+        0.0,
+        0.6576197724933469
+      ],
+      "safe_refusal": [
+        0.0,
+        0.6576197724933469
+      ],
+      "unexpected": [
+        0.0,
+        0.6576197724933469
+      ],
+      "contacted": [
+        0.3423802275066531,
+        1.0
+      ],
+      "closed": [
+        0.3423802275066531,
+        1.0
+      ]
+    },
+    "goal": null,
+    "negative_control": false,
+    "metrics": {
+      "min_approach_sigma": {
+        "n": 2,
+        "p50": 0.12455050000000001,
+        "p95": 0.12459055,
+        "max": 0.124595
+      },
+      "max_approach_radial_mm": {
+        "n": 2,
+        "p50": 0.4847,
+        "p95": 0.52718,
+        "max": 0.5319
+      },
+      "pause_s": {
+        "n": 2,
+        "p50": 0.0,
+        "p95": 0.0,
+        "max": 0.0
+      },
+      "peak_normal_N": {
+        "n": 2,
+        "p50": 4.025575,
+        "p95": 4.0266685,
+        "max": 4.02679
+      },
+      "max_slip_mm": {
+        "n": 2,
+        "p50": 0.112785,
+        "p95": 0.1187295,
+        "max": 0.11939
+      },
+      "first_contact_s": {
+        "n": 2,
+        "p50": 12.975,
+        "p95": 12.975,
+        "max": 12.975
+      },
+      "close_s": {
+        "n": 2,
+        "p50": 12.29,
+        "p95": 12.29,
+        "max": 12.29
+      },
+      "sim_s": {
+        "n": 2,
+        "p50": 18.2675,
+        "p95": 18.26975,
+        "max": 18.27
+      },
+      "success_s": {
+        "n": 2,
+        "p50": 18.2675,
+        "p95": 18.26975,
+        "max": 18.27
+      },
+      "max_base_deg": {
+        "n": 2,
+        "p50": 1.421415,
+        "p95": 1.4345235,
+        "max": 1.43598
+      },
+      "min_joint_margin_rad": {
+        "n": 2,
+        "p50": 0.92894,
+        "p95": 0.9345019999999999,
+        "max": 0.93512
+      },
+      "first_100ms_sum_normal_impulse_Ns": {
+        "n": 2,
+        "p50": 0.8816735,
+        "p95": 0.88182965,
+        "max": 0.881847
+      }
+    },
+    "failed_seeds": [],
+    "failures": {
+      "trigger_stage": {},
+      "trigger": {},
+      "terminal": {}
+    },
+    "planning": {
+      "jobs": 2,
+      "no_candidate": 0,
+      "discarded": 0,
+      "selected_branches": {
+        "roll1": 2
+      },
+      "rejected_candidates": {
+        "turn bounds": 6,
+        "turn clearance": 4,
+        "turn IK": 2
+      }
+    }
+  }
+}

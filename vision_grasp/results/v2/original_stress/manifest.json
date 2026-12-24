@@ -1,0 +1,28 @@
+{
+  "variant": "full",
+  "first": 0,
+  "seeds_per_case": 2,
+  "cases": [
+    "blind",
+    "extended",
+    "frequency10",
+    "frequency30",
+    "ideal",
+    "jitter",
+    "latency0",
+    "latency150",
+    "noise1",
+    "noise5",
+    "occluded",
+    "pitch05",
+    "roll1",
+    "step1ms",
+    "step2_5ms",
+    "unreachable",
+    "v10",
+    "v20",
+    "yaw1",
+    "yaw3"
+  ],
+  "source_sha256": "a2a1e3b1ceef2de29730a9cc8df4b27f61acf69446ae546596ff6adb2c3a9f86"
+}

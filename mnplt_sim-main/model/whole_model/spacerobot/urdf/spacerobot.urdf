@@ -1,0 +1,789 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="spacerobot">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="0 0 1.0245"
+        rpy="0 0 0" />
+      <mass
+        value="1493.2" />
+      <inertia
+        ixx="17433.13"
+        ixy="24.43"
+        ixz="0"
+        iyy="1385.22"
+        iyz="0"
+        izz="18030.33" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0.66667 0.24706 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="Arm_1_link_1">
+    <inertial>
+      <origin
+        xyz="0 0.013631 0.13304"
+        rpy="0 0 0" />
+      <mass
+        value="39.618" />
+      <inertia
+        ixx="0.30554"
+        ixy="0"
+        ixz="0"
+        iyy="0.25403"
+        iyz="0.03"
+        izz="0.15563" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base2Arm_1_link_1"
+    type="continuous">
+    <origin
+      xyz="0.8 0.8 2.1"
+      rpy="0 0 3.1416" />
+    <parent
+      link="base_link" />
+    <child
+      link="Arm_1_link_1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_2">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.9098 0.44314 0.031373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_1_2_Arm_1_link_2"
+    type="continuous">
+    <origin
+      xyz="0 0.15 0.19"
+      rpy="0 -1.5708 -1.5708" />
+    <parent
+      link="Arm_1_link_1" />
+    <child
+      link="Arm_1_link_2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_3">
+    <inertial>
+      <origin
+        xyz="0 0.011017 0.8422"
+        rpy="0 0 0" />
+      <mass
+        value="22.757" />
+      <inertia
+        ixx="2.69"
+        ixy="0"
+        ixz="0"
+        iyy="2.68"
+        iyz="0.06"
+        izz="0.06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_2_2_Arm_1_link_3"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="Arm_1_link_2" />
+    <child
+      link="Arm_1_link_3" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_4">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_3_2_Arm_1_link_4"
+    type="continuous">
+    <origin
+      xyz="0 0.1 1.08"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="Arm_1_link_3" />
+    <child
+      link="Arm_1_link_4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_5">
+    <inertial>
+      <origin
+        xyz="0 0.11343 1.1109"
+        rpy="0 0 0" />
+      <mass
+        value="42.614" />
+      <inertia
+        ixx="1.75"
+        ixy="0"
+        ixz="0"
+        iyy="1.47"
+        iyz="0.29"
+        izz="0.33" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_4_2_Arm_1_link_5"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="0 -1.5708 -1.5708" />
+    <parent
+      link="Arm_1_link_4" />
+    <child
+      link="Arm_1_link_5" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_6">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_5_2_Arm_1_link_6"
+    type="continuous">
+    <origin
+      xyz="0 0.08 1.26"
+      rpy="0 -1.5708 1.5708" />
+    <parent
+      link="Arm_1_link_5" />
+    <child
+      link="Arm_1_link_6" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_1_link_7">
+    <inertial>
+      <origin
+        xyz="0 0 0.10565"
+        rpy="0 0 0" />
+      <mass
+        value="8.269" />
+      <inertia
+        ixx="0.04"
+        ixy="0"
+        ixz="0"
+        iyy="0.04"
+        iyz="0"
+        izz="0.01" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.65098 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_1_link_7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_1_link_6_2_Arm_1_link_7"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="Arm_1_link_6" />
+    <child
+      link="Arm_1_link_7" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_1">
+    <inertial>
+      <origin
+        xyz="0 0.013631 0.13304"
+        rpy="0 0 0" />
+      <mass
+        value="39.618" />
+      <inertia
+        ixx="0.30554"
+        ixy="0"
+        ixz="0"
+        iyy="0.25403"
+        iyz="0.030757"
+        izz="0.15563" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 0 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="base2Arm_2_link_1"
+    type="continuous">
+    <origin
+      xyz="-0.8 -0.8 2.1"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="Arm_2_link_1" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_2">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.9098 0.44314 0.031373 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_1_2_Arm_2_link_2"
+    type="continuous">
+    <origin
+      xyz="0 0.15 0.19"
+      rpy="0 -1.5708 -1.5708" />
+    <parent
+      link="Arm_2_link_1" />
+    <child
+      link="Arm_2_link_2" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_3">
+    <inertial>
+      <origin
+        xyz="0 0.011017 0.8422"
+        rpy="0 0 0" />
+      <mass
+        value="22.757" />
+      <inertia
+        ixx="2.69"
+        ixy="0"
+        ixz="0"
+        iyy="2.68"
+        iyz="0.06"
+        izz="0.06" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_2_2_Arm_2_link_3"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="Arm_2_link_2" />
+    <child
+      link="Arm_2_link_3" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_4">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_4.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="1 1 0 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_4.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_3_2_Arm_2_link_4"
+    type="continuous">
+    <origin
+      xyz="0 0.1 1.08"
+      rpy="-1.5708 0 0" />
+    <parent
+      link="Arm_2_link_3" />
+    <child
+      link="Arm_2_link_4" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_5">
+    <inertial>
+      <origin
+        xyz="0 0.11343 1.1109"
+        rpy="0 0 0" />
+      <mass
+        value="42.614" />
+      <inertia
+        ixx="1.75"
+        ixy="0"
+        ixz="0"
+        iyy="1.47"
+        iyz="0.29"
+        izz="0.33" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_5.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_5.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_4_2_Arm_2_link_5"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="0 -1.5708 -1.5708" />
+    <parent
+      link="Arm_2_link_4" />
+    <child
+      link="Arm_2_link_5" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_6">
+    <inertial>
+      <origin
+        xyz="0 0.018673 0.08"
+        rpy="0 0 0" />
+      <mass
+        value="13.427" />
+      <inertia
+        ixx="0.043493"
+        ixy="0"
+        ixz="0"
+        iyy="0.031896"
+        iyz="0"
+        izz="0.029035" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_6.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.98824 0.73725 0.51765 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_6.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_5_2_Arm_2_link_6"
+    type="continuous">
+    <origin
+      xyz="0 0.08 1.26"
+      rpy="0 -1.5708 1.5708" />
+    <parent
+      link="Arm_2_link_5" />
+    <child
+      link="Arm_2_link_6" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+  <link
+    name="Arm_2_link_7">
+    <inertial>
+      <origin
+        xyz="0 0 0.10565"
+        rpy="0 0 0" />
+      <mass
+        value="8.269" />
+      <inertia
+        ixx="0.04"
+        ixy="0"
+        ixz="0"
+        iyy="0.04"
+        iyz="0"
+        izz="0.01" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_7.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.65098 0.61961 0.58824 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://spacerobot/meshes/Arm_2_link_7.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="Arm_2_link_6_2_Arm_2_link_7"
+    type="continuous">
+    <origin
+      xyz="0 0.1 0.08"
+      rpy="1.5708 0 3.1416" />
+    <parent
+      link="Arm_2_link_6" />
+    <child
+      link="Arm_2_link_7" />
+    <axis
+      xyz="0 0 1" />
+  </joint>
+</robot>

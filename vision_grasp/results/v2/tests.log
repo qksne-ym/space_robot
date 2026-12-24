@@ -1,0 +1,91 @@
+test_change_detection (test_adaptive.AdaptiveTests.test_change_detection) ... ok
+test_correlated_disk_origin (test_adaptive.AdaptiveTests.test_correlated_disk_origin) ... ok
+test_loss_and_late_frames (test_adaptive.AdaptiveTests.test_loss_and_late_frames) ... ok
+test_projection_against_finite_difference (test_adaptive.AdaptiveTests.test_projection_against_finite_difference) ... ok
+test_startup (test_adaptive.AdaptiveTests.test_startup) ... ok
+test_design_defaults (test_benchmark_v2.BatchIntegrity.test_design_defaults) ... ok
+test_export_respects_ablation_subset (test_benchmark_v2.BatchIntegrity.test_export_respects_ablation_subset) ... ok
+test_reject_modified_config_or_invalid_success (test_benchmark_v2.BatchIntegrity.test_reject_modified_config_or_invalid_success) ... ok
+test_resume_refuses_code_or_design_changes (test_benchmark_v2.BatchIntegrity.test_resume_refuses_code_or_design_changes) ... v1: 2/2, 1 workers, /tmp/tmpnnvtcmd0/v1
+v1 {'v20': (1, 2)}
+ok
+test_all_trials_in_denominator_and_conditional_quality (test_benchmark_v2.Semantics.test_all_trials_in_denominator_and_conditional_quality) ... ok
+test_first_close_uses_preceding_touch (test_benchmark_v2.Semantics.test_first_close_uses_preceding_touch) ... ok
+test_inference (test_benchmark_v2.Semantics.test_inference) ... ok
+test_no_contact_timeout_is_distinct_from_abort (test_benchmark_v2.Semantics.test_no_contact_timeout_is_distinct_from_abort) ... ok
+test_pairing_matches_the_seed_not_row_number (test_benchmark_v2.Semantics.test_pairing_matches_the_seed_not_row_number) ... ok
+test_planning_jobs_are_distinct_from_attempted_grasps (test_benchmark_v2.Semantics.test_planning_jobs_are_distinct_from_attempted_grasps) ... ok
+test_protective_transition_is_not_final_failure (test_benchmark_v2.Semantics.test_protective_transition_is_not_final_failure) ... ok
+test_intrinsic_extrinsic_depth (test_camera.ImagePipeline.test_intrinsic_extrinsic_depth) ... ok
+test_occluded_rotated (test_camera.ImagePipeline.test_occluded_rotated) ... ok
+test_target_lost (test_camera.ImagePipeline.test_target_lost) ... ok
+test_transport (test_camera.ImagePipeline.test_transport) ... ok
+test_extended_contacts_really_enter_solver (test_collision.TestCollision.test_extended_contacts_really_enter_solver)
+Check contact generation, not just collision mask arrays. ... ok
+test_fast_check_and_full_constraints_agree (test_collision.TestCollision.test_fast_check_and_full_constraints_agree) ... ok
+test_nominal_turn_and_shortcut (test_collision.TestCollision.test_nominal_turn_and_shortcut)
+Both terminal poses are clear. Only one approach passes the sweep. ... ok
+test_only_matched_pads_may_touch (test_collision.TestCollision.test_only_matched_pads_may_touch) ... ok
+test_planning_scene_is_private (test_collision.TestCollision.test_planning_scene_is_private)
+Holding observations fixed makes arbitrary hidden poses irrelevant. ... ok
+test_qp_slows_before_collision (test_collision.TestCollision.test_qp_slows_before_collision) ... ok
+test_self_bus_wings_and_cross_arm (test_collision.TestCollision.test_self_bus_wings_and_cross_arm) ... ok
+test_velocity_damper_matches_finite_differences (test_collision.TestCollision.test_velocity_damper_matches_finite_differences)
+Include all moving parts in the derivative, in their own frames. ... ok
+test_visual_uncertainty_only_inflates_target_pairs (test_collision.TestCollision.test_visual_uncertainty_only_inflates_target_pairs) ... ok
+test_blind_cannot_use_target_truth (test_control.Boundary.test_blind_cannot_use_target_truth) ... ok
+test_measurement_loss_in_contact_does_not_open_hand (test_control.Boundary.test_measurement_loss_in_contact_does_not_open_hand) ... ok
+test_overload_releases_and_withdraws (test_control.Boundary.test_overload_releases_and_withdraws) ... ok
+test_pre_alignment_contact_never_advances_to_standoff (test_control.Boundary.test_pre_alignment_contact_never_advances_to_standoff) ... ok
+test_retreat_stops_when_vision_expires (test_control.Boundary.test_retreat_stops_when_vision_expires) ... ok
+test_state_contains_only_servicer (test_control.Boundary.test_state_contains_only_servicer) ... ok
+test_unreachable_is_rejected (test_control.Boundary.test_unreachable_is_rejected) ... ok
+test_admittance_common_differential (test_control.Numeric.test_admittance_common_differential) ... ok
+test_finger_load_is_independent_and_bounded (test_control.Numeric.test_finger_load_is_independent_and_bounded) ... ok
+test_moving_goal_finite_difference (test_control.Numeric.test_moving_goal_finite_difference) ... ok
+test_qp_kkt_and_bounds (test_control.Numeric.test_qp_kkt_and_bounds) ... ok
+test_replan_preserves_derivatives (test_control.Numeric.test_replan_preserves_derivatives) ... ok
+test_unit_conversions (test_control.Numeric.test_unit_conversions) ... ok
+test_delayed_disk_occlusion (test_end_to_end.ClosedLoop.test_delayed_disk_occlusion) ... ok
+test_full_image_and_replay (test_end_to_end.ClosedLoop.test_full_image_and_replay) ... ok
+test_camera_interpolated_at_capture (test_estimation.EstimationTests.test_camera_interpolated_at_capture) ... ok
+test_covariance_and_invalid_quaternions (test_estimation.EstimationTests.test_covariance_and_invalid_quaternions) ... ok
+test_delayed_moving_body_accuracy (test_estimation.EstimationTests.test_delayed_moving_body_accuracy) ... ok
+test_delayed_replay_matches_chronological_filter (test_estimation.EstimationTests.test_delayed_replay_matches_chronological_filter) ... ok
+test_direction_conventions (test_estimation.EstimationTests.test_direction_conventions) ... ok
+test_disk_tcp_no_double_correction (test_estimation.EstimationTests.test_disk_tcp_no_double_correction) ... ok
+test_drop_duplicate_and_outlier (test_estimation.EstimationTests.test_drop_duplicate_and_outlier) ... ok
+test_mock_rate_loss_and_recorded_time (test_estimation.EstimationTests.test_mock_rate_loss_and_recorded_time) ... ok
+test_protocol_examples (test_estimation.EstimationTests.test_protocol_examples) ... ok
+test_uncertainty_growth_and_recovery (test_estimation.EstimationTests.test_uncertainty_growth_and_recovery) ... ok
+test_zmq_live_nonblocking (test_estimation.EstimationTests.test_zmq_live_nonblocking) ... ok
+test_feed_model_and_hard_stop_between_mpc_updates (test_guidance_v2.TestFeed.test_feed_model_and_hard_stop_between_mpc_updates) ... ok
+test_schedule (test_guidance_v2.TestFeed.test_schedule) ... ok
+test_worst_bound (test_guidance_v2.TestFeed.test_worst_bound) ... ok
+test_monitor_detects_second_sample_and_reuses_only_for_50ms (test_guidance_v2.TestGuidance.test_monitor_detects_second_sample_and_reuses_only_for_50ms) ... ok
+test_no_observations_and_outside_workspace (test_guidance_v2.TestGuidance.test_no_observations_and_outside_workspace) ... ok
+test_preview_has_private_data_and_no_target_state (test_guidance_v2.TestGuidance.test_preview_has_private_data_and_no_target_state) ... ok
+test_selection_and_discard_at_the_handoff (test_guidance_v2.TestGuidance.test_selection_and_discard_at_the_handoff) ... ok
+test_stress_examples (test_guidance_v2.TestGuidance.test_stress_examples) ... ok
+test_tactile_correction_only_uses_consistent_pads (test_guidance_v2.TestGuidance.test_tactile_correction_only_uses_consistent_pads) ... ok
+test_worse_hand_stops_both_and_recovery_is_rate_limited (test_guidance_v2.TestGuidance.test_worse_hand_stops_both_and_recovery_is_rate_limited) ... ok
+test_contact_and_disabled_mode_match_v1 (test_redundancy.TestRedundancy.test_contact_and_disabled_mode_match_v1) ... ok
+test_fast_projected_gradient_matches_all_14_mnplt_partials (test_redundancy.TestRedundancy.test_fast_projected_gradient_matches_all_14_mnplt_partials) ... ok
+test_fresh_projection_and_gradient_reuse (test_redundancy.TestRedundancy.test_fresh_projection_and_gradient_reuse) ... ok
+test_guard_and_reference_bounds_remain_hard (test_redundancy.TestRedundancy.test_guard_and_reference_bounds_remain_hard) ... ok
+test_spectrum_invariance_and_null_basis (test_redundancy.TestRedundancy.test_spectrum_invariance_and_null_basis) ... ok
+test_actual_loss_of_one_direction (test_redundancy.TestSpectrum.test_actual_loss_of_one_direction) ... ok
+test_smooth_damping_and_limits (test_redundancy.TestSpectrum.test_smooth_damping_and_limits) ... ok
+test_complete_and_read_only (test_verify_v2.TestArchives.test_complete_and_read_only) ... ok
+test_incomplete_or_duplicate_seed (test_verify_v2.TestArchives.test_incomplete_or_duplicate_seed) ... ok
+test_source_and_fixed_design (test_verify_v2.TestArchives.test_source_and_fixed_design) ... ok
+test_stale_summary_and_stale_comparisons (test_verify_v2.TestArchives.test_stale_summary_and_stale_comparisons) ... ok
+test_bad_metrics_and_mislabeled_control (test_verify_v2.TestOutcomes.test_bad_metrics_and_mislabeled_control) ... ok
+test_done_is_not_sufficient (test_verify_v2.TestOutcomes.test_done_is_not_sufficient) ... ok
+test_same_tick_contact_is_early (test_verify_v2.TestOutcomes.test_same_tick_contact_is_early) ... ok
+test_timeout_is_not_an_active_abort (test_verify_v2.TestOutcomes.test_timeout_is_not_an_active_abort) ... ok
+
+----------------------------------------------------------------------
+Ran 80 tests in 98.346s
+
+OK

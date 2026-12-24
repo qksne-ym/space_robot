@@ -1,0 +1,304 @@
+{
+  "n_seeds": 100,
+  "first_seed": 0,
+  "startup": {
+    "0.3mm_0.03deg": {
+      "v1": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 0.4,
+          "body_mm": 0.3407067903774496,
+          "body_deg": 0.03506623986119911,
+          "worst_tcp_mm": 14.494743945010766,
+          "lateral_3sigma_mm": 35.69988332492376,
+          "axial_3sigma_mm": 22.49559945354494
+        },
+        "p95": {
+          "ready_s": 0.4,
+          "body_mm": 0.6173898678629656,
+          "body_deg": 0.06325418941972462,
+          "worst_tcp_mm": 25.119940164857482,
+          "lateral_3sigma_mm": 35.700394333003096,
+          "axial_3sigma_mm": 22.495672331848745
+        }
+      },
+      "adaptive": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 0.4,
+          "body_mm": 0.34072465727492257,
+          "body_deg": 0.034907403250822554,
+          "worst_tcp_mm": 14.422099603119923,
+          "lateral_3sigma_mm": 29.106412874947935,
+          "axial_3sigma_mm": 18.868219774059284
+        },
+        "p95": {
+          "ready_s": 0.4,
+          "body_mm": 0.6174395250209602,
+          "body_deg": 0.06329087334436395,
+          "worst_tcp_mm": 25.150936939734038,
+          "lateral_3sigma_mm": 29.149079336931262,
+          "axial_3sigma_mm": 18.896537037958474
+        }
+      }
+    },
+    "1mm_0.1deg": {
+      "v1": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 0.4,
+          "body_mm": 1.1343779444249393,
+          "body_deg": 0.11628434872939049,
+          "worst_tcp_mm": 47.94426609084532,
+          "lateral_3sigma_mm": 96.12226772392998,
+          "axial_3sigma_mm": 62.45260944103741
+        },
+        "p95": {
+          "ready_s": 0.4,
+          "body_mm": 2.0530344970049064,
+          "body_deg": 0.21083971223714082,
+          "worst_tcp_mm": 84.04482258872888,
+          "lateral_3sigma_mm": 96.12622944627105,
+          "axial_3sigma_mm": 62.45339007696123
+        }
+      },
+      "adaptive": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 0.85,
+          "body_mm": 0.793154419510621,
+          "body_deg": 0.07263943884452778,
+          "worst_tcp_mm": 14.787543770898882,
+          "lateral_3sigma_mm": 32.261540472257714,
+          "axial_3sigma_mm": 20.93091313732621
+        },
+        "p95": {
+          "ready_s": 0.85,
+          "body_mm": 1.288646293656246,
+          "body_deg": 0.14061340846738452,
+          "worst_tcp_mm": 25.349295844976055,
+          "lateral_3sigma_mm": 32.546961666343165,
+          "axial_3sigma_mm": 21.11917765131871
+        }
+      }
+    },
+    "5mm_2deg": {
+      "v1": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 0.4,
+          "body_mm": 5.332073944410823,
+          "body_deg": 1.8881556943649775,
+          "worst_tcp_mm": 554.3384745360195,
+          "lateral_3sigma_mm": 1348.3299202106587,
+          "axial_3sigma_mm": 601.3966528592307
+        },
+        "p95": {
+          "ready_s": 0.4,
+          "body_mm": 9.790152320488419,
+          "body_deg": 3.343945409443973,
+          "worst_tcp_mm": 887.6925002059277,
+          "lateral_3sigma_mm": 1358.5652693984084,
+          "axial_3sigma_mm": 604.7106941240914
+        }
+      },
+      "adaptive": {
+        "ready_by_12s": 100,
+        "p50": {
+          "ready_s": 6.45,
+          "body_mm": 1.4048625954272524,
+          "body_deg": 0.5356271132420477,
+          "worst_tcp_mm": 16.89536547877671,
+          "lateral_3sigma_mm": 39.94527878879633,
+          "axial_3sigma_mm": 18.10453223861021
+        },
+        "p95": {
+          "ready_s": 6.55,
+          "body_mm": 2.4220400345328907,
+          "body_deg": 0.963005653105029,
+          "worst_tcp_mm": 32.440297838152475,
+          "lateral_3sigma_mm": 39.98522366771249,
+          "axial_3sigma_mm": 18.125977023150025
+        }
+      }
+    }
+  },
+  "disturbance": {
+    "quiet": {
+      "v1": {
+        "position_mm": 0.18587358485200525,
+        "velocity_mm_s": 0.2688080953354083,
+        "rejected_fraction": 0.0,
+        "rotation_rate_deg_s": 0.03190523256472025,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "fixed_quiet": {
+        "position_mm": 0.1394251938269976,
+        "velocity_mm_s": 0.11871980252619047,
+        "rejected_fraction": 0.000125,
+        "rotation_rate_deg_s": 0.014659779401598344,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "adaptive": {
+        "position_mm": 0.13980899592650156,
+        "velocity_mm_s": 0.11929167714507799,
+        "rejected_fraction": 0.000125,
+        "rotation_rate_deg_s": 0.014639568779702081,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          1,
+          0
+        ]
+      }
+    },
+    "jitter": {
+      "v1": {
+        "position_mm": 0.7051486566260526,
+        "velocity_mm_s": 0.7851147370622722,
+        "rejected_fraction": 0.3744999999999999,
+        "rotation_rate_deg_s": 0.03340415247168548,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "fixed_quiet": {
+        "position_mm": 0.496266722965723,
+        "velocity_mm_s": 0.3210834439339184,
+        "rejected_fraction": 0.381625,
+        "rotation_rate_deg_s": 0.015314979239717337,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "adaptive": {
+        "position_mm": 0.3326584227101519,
+        "velocity_mm_s": 0.2531032362616125,
+        "rejected_fraction": 0.019999999999999997,
+        "rotation_rate_deg_s": 0.014727666584878386,
+        "R_median": [
+          7.353347207261471,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          8,
+          0
+        ]
+      }
+    },
+    "acceleration": {
+      "v1": {
+        "position_mm": 1.2786151401742984,
+        "velocity_mm_s": 3.9626565143881596,
+        "rejected_fraction": 0.17362500000000003,
+        "rotation_rate_deg_s": 0.08060473806265014,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "fixed_quiet": {
+        "position_mm": 1.3756712016963986,
+        "velocity_mm_s": 4.137843585459476,
+        "rejected_fraction": 0.17750000000000005,
+        "rotation_rate_deg_s": 0.06950669874162722,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "adaptive": {
+        "position_mm": 0.4470021015820269,
+        "velocity_mm_s": 2.4395206441312336,
+        "rejected_fraction": 0.005375,
+        "rotation_rate_deg_s": 0.016464006739733018,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          100,
+          0
+        ]
+      }
+    },
+    "spin": {
+      "v1": {
+        "position_mm": 0.25884857578867715,
+        "velocity_mm_s": 0.7922347080221143,
+        "rejected_fraction": 0.17337500000000006,
+        "rotation_rate_deg_s": 0.4131700629352037,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "fixed_quiet": {
+        "position_mm": 0.2226877295827217,
+        "velocity_mm_s": 0.7005075170895584,
+        "rejected_fraction": 0.1740000000000001,
+        "rotation_rate_deg_s": 0.43224167262820473,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          0,
+          0
+        ]
+      },
+      "adaptive": {
+        "position_mm": 0.14237408198409862,
+        "velocity_mm_s": 0.13205990108213203,
+        "rejected_fraction": 0.004125,
+        "rotation_rate_deg_s": 0.24669510310670614,
+        "R_median": [
+          1.0,
+          1.0
+        ],
+        "Q_changed_seeds": [
+          1,
+          100
+        ]
+      }
+    }
+  }
+}

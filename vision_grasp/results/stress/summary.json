@@ -1,0 +1,560 @@
+{
+  "blind": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  },
+  "extended": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.11084,
+      0.11362,
+      0.11393
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.09308,
+      0.09486,
+      0.09506
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04772,
+      4.0547,
+      4.05548
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.44219,
+      1.4427,
+      1.44276
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.64287,
+      0.70585,
+      0.71285
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.4975,
+      24.49975,
+      24.5
+    ]
+  },
+  "frequency10": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.17816,
+      0.21959,
+      0.22419
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.12965,
+      0.13476,
+      0.13533
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.05314,
+      4.06116,
+      4.06205
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.49179,
+      1.53952,
+      1.54482
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.75418,
+      0.85089,
+      0.86164
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.8425,
+      24.84475,
+      24.845
+    ]
+  },
+  "frequency30": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.12564,
+      0.15064,
+      0.15342
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.08602,
+      0.08947,
+      0.08985
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04296,
+      4.04456,
+      4.04474
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.54155,
+      1.56866,
+      1.57167
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.78757,
+      0.85754,
+      0.86531
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.3825,
+      24.38925,
+      24.39
+    ]
+  },
+  "ideal": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.05221,
+      0.05221,
+      0.05221
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.04249,
+      0.04249,
+      0.04249
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.00783,
+      4.00783,
+      4.00783
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.46342,
+      1.46342,
+      1.46342
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.93647,
+      0.93647,
+      0.93647
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.485,
+      24.485,
+      24.485
+    ]
+  },
+  "jitter": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.1153,
+      0.12871,
+      0.1302
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.08291,
+      0.08827,
+      0.08886
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.05848,
+      4.06785,
+      4.06889
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.48554,
+      1.5158,
+      1.51916
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.86204,
+      0.86685,
+      0.86738
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.2225,
+      24.53075,
+      24.565
+    ]
+  },
+  "latency0": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.10733,
+      0.11024,
+      0.11056
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.09067,
+      0.09325,
+      0.09354
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04468,
+      4.05164,
+      4.05241
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.44241,
+      1.44374,
+      1.44389
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.6425,
+      0.70631,
+      0.7134
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.4475,
+      24.44975,
+      24.45
+    ]
+  },
+  "latency150": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.12044,
+      0.12256,
+      0.1228
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.0976,
+      0.09888,
+      0.09902
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.0535,
+      4.06054,
+      4.06132
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.44251,
+      1.44295,
+      1.443
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.61392,
+      0.70457,
+      0.71464
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.6,
+      24.6,
+      24.6
+    ]
+  },
+  "noise1": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.31899,
+      0.41804,
+      0.42904
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.17187,
+      0.17492,
+      0.17526
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.07728,
+      4.0854,
+      4.0863
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.45592,
+      1.47132,
+      1.47303
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.45102,
+      0.63114,
+      0.65115
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.505,
+      24.505,
+      24.505
+    ]
+  },
+  "noise5": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  },
+  "occluded": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.09949,
+      0.1053,
+      0.10594
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.16209,
+      0.17036,
+      0.17128
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04146,
+      4.04612,
+      4.04664
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.4683,
+      1.48066,
+      1.48203
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.74702,
+      0.7805,
+      0.78422
+    ],
+    "sim_s_success_p50_p95_max": [
+      26.2875,
+      26.28975,
+      26.29
+    ]
+  },
+  "pitch05": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.10857,
+      0.11312,
+      0.11362
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.112,
+      0.12612,
+      0.12769
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04763,
+      4.05373,
+      4.05441
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      2.17596,
+      2.18121,
+      2.18179
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.68287,
+      0.78062,
+      0.79149
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.5,
+      24.5,
+      24.5
+    ]
+  },
+  "roll1": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.11,
+      0.11193,
+      0.11214
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.09756,
+      0.10352,
+      0.10418
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.05412,
+      4.06442,
+      4.06556
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.61678,
+      1.63225,
+      1.63397
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.71503,
+      0.78207,
+      0.78951
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.495,
+      24.495,
+      24.495
+    ]
+  },
+  "step1ms": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.17523,
+      0.18215,
+      0.18292
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.17758,
+      0.19756,
+      0.19978
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04656,
+      4.05053,
+      4.05097
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.4639,
+      1.46597,
+      1.4662
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.63837,
+      0.72856,
+      0.73858
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.4825,
+      24.48475,
+      24.485
+    ]
+  },
+  "step2_5ms": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      0.14745,
+      0.15441,
+      0.15518
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.13884,
+      0.15573,
+      0.15761
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.04751,
+      4.05239,
+      4.05293
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      1.45588,
+      1.45688,
+      1.45699
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.63448,
+      0.69714,
+      0.7041
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.4875,
+      24.48975,
+      24.49
+    ]
+  },
+  "unreachable": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  },
+  "v10": {
+    "n": 2,
+    "passed": 2,
+    "fraction": 1.0,
+    "failed_seeds": [],
+    "max_slip_mm_success_p50_p95_max": [
+      1.24112,
+      1.25203,
+      1.25324
+    ],
+    "max_rotation_drift_deg_success_p50_p95_max": [
+      0.58479,
+      0.60466,
+      0.60687
+    ],
+    "peak_normal_N_success_p50_p95_max": [
+      4.12469,
+      4.12589,
+      4.12602
+    ],
+    "max_base_deg_success_p50_p95_max": [
+      2.09944,
+      2.10601,
+      2.10674
+    ],
+    "first_100ms_sum_normal_impulse_Ns_success_p50_p95_max": [
+      0.61462,
+      0.71007,
+      0.72067
+    ],
+    "sim_s_success_p50_p95_max": [
+      24.4975,
+      24.49975,
+      24.5
+    ]
+  },
+  "v20": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  },
+  "yaw1": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  },
+  "yaw3": {
+    "n": 2,
+    "passed": 0,
+    "fraction": 0.0,
+    "failed_seeds": [
+      0,
+      1
+    ]
+  }
+}

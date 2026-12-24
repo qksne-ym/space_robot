@@ -1,0 +1,3152 @@
+{
+  "versus_v1": {
+    "blind": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "clean_abort": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "timeout": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "safe_refusal": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -0.15000000000000002,
+          "p95": -0.15000000000000002,
+          "max": -0.15000000000000002
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    },
+    "extended": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.024430000000000174,
+          "p95": -0.01776100000000045,
+          "max": -0.01702000000000048
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.0034499999999999947,
+          "p95": 0.03767699999999999,
+          "max": 0.04147999999999999
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.1725,
+          "p95": -6.134250000000001,
+          "max": -6.130000000000001
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.185000000000001,
+          "p95": -6.1400000000000015,
+          "max": -6.135000000000002
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.187500000000002,
+          "p95": -6.1357500000000025,
+          "max": -6.130000000000003
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.187500000000002,
+          "p95": -6.1357500000000025,
+          "max": -6.130000000000003
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.023214999999999986,
+          "p95": 0.002079500000000054,
+          "max": 0.004890000000000061
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.050890000000000046,
+          "p95": 0.056686,
+          "max": 0.05732999999999999
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.10896149999999999,
+          "p95": 0.20363385000000003,
+          "max": 0.21415300000000004
+        }
+      }
+    },
+    "frequency10": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.026574999999999793,
+          "p95": -0.01706649999999965,
+          "max": -0.016009999999999636
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.049205,
+          "p95": 0.0238615,
+          "max": 0.03198000000000001
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.2375,
+          "p95": -6.226249999999999,
+          "max": -6.225
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.2375,
+          "p95": -6.23525,
+          "max": -6.234999999999999
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.037245000000000084,
+          "p95": -0.011842500000000037,
+          "max": -0.009020000000000028
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.04742499999999994,
+          "p95": 0.05592549999999997,
+          "max": 0.056869999999999976
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": -0.07703549999999998,
+          "p95": 0.05030865,
+          "max": 0.06445800000000002
+        }
+      }
+    },
+    "frequency30": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.02428499999999989,
+          "p95": -0.02273249999999951,
+          "max": -0.02255999999999947
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.0413,
+          "p95": -0.018944000000000006,
+          "max": -0.016460000000000002
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.170000000000001,
+          "p95": -6.1610000000000005,
+          "max": -6.16
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.172499999999999,
+          "p95": -6.17025,
+          "max": -6.17
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.1800000000000015,
+          "p95": -6.171000000000002,
+          "max": -6.170000000000002
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.1800000000000015,
+          "p95": -6.171000000000002,
+          "max": -6.170000000000002
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.12597000000000003,
+          "p95": -0.1083030000000001,
+          "max": -0.1063400000000001
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.05415000000000003,
+          "p95": 0.05685000000000003,
+          "max": 0.057150000000000034
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": -0.04035349999999999,
+          "p95": 0.06419544999999999,
+          "max": 0.07581199999999999
+        }
+      }
+    },
+    "ideal": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": 0.005980000000000096,
+          "p95": 0.005980000000000096,
+          "max": 0.005980000000000096
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.0033299999999999996,
+          "p95": 0.0033299999999999996,
+          "max": 0.0033299999999999996
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.234999999999998,
+          "p95": -6.234999999999998,
+          "max": -6.234999999999998
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.235000000000001,
+          "p95": -6.235000000000001,
+          "max": -6.235000000000001
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.026529999999999943,
+          "p95": -0.026529999999999943,
+          "max": -0.026529999999999943
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.030789999999999984,
+          "p95": 0.030789999999999984,
+          "max": 0.030789999999999984
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": -0.07879100000000006,
+          "p95": -0.07879100000000006,
+          "max": -0.07879100000000006
+        }
+      }
+    },
+    "jitter": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.03189499999999956,
+          "p95": -0.020352499999999288,
+          "max": -0.019069999999999254
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.00675499999999999,
+          "p95": 0.02578549999999998,
+          "max": 0.02789999999999998
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -5.887499999999998,
+          "p95": -5.502749999999999,
+          "max": -5.459999999999999
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -5.8875,
+          "p95": -5.502749999999999,
+          "max": -5.459999999999999
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -5.887499999999999,
+          "p95": -5.502749999999997,
+          "max": -5.459999999999997
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -5.887499999999999,
+          "p95": -5.502749999999997,
+          "max": -5.459999999999997
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.047820000000000085,
+          "p95": 0.011372999999999904,
+          "max": 0.01794999999999991
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.04667500000000002,
+          "p95": 0.048119499999999996,
+          "max": 0.04827999999999999
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": -0.08237750000000005,
+          "p95": -0.07510775000000003,
+          "max": -0.07430000000000003
+        }
+      }
+    },
+    "latency0": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.022194999999999965,
+          "p95": -0.015647500000000036,
+          "max": -0.014920000000000044
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.0046649999999999955,
+          "p95": 0.039454499999999997,
+          "max": 0.04332
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.175,
+          "p95": -6.139,
+          "max": -6.135
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.187500000000001,
+          "p95": -6.144750000000001,
+          "max": -6.140000000000001
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.190000000000001,
+          "p95": -6.140500000000001,
+          "max": -6.135000000000002
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.190000000000001,
+          "p95": -6.140500000000001,
+          "max": -6.135000000000002
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.023544999999999927,
+          "p95": 0.0027395000000000032,
+          "max": 0.005659999999999998
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.050785000000000025,
+          "p95": 0.05664850000000002,
+          "max": 0.05730000000000002
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.10766800000000004,
+          "p95": 0.2045152,
+          "max": 0.21527600000000002
+        }
+      }
+    },
+    "latency150": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.028845000000000454,
+          "p95": -0.02171250000000029,
+          "max": -0.02092000000000027
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.0026650000000000076,
+          "p95": 0.029496499999999985,
+          "max": 0.03306999999999999
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.1674999999999995,
+          "p95": -6.12925,
+          "max": -6.125
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.182499999999999,
+          "p95": -6.135249999999999,
+          "max": -6.129999999999999
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.182500000000001,
+          "p95": -6.13075,
+          "max": -6.125
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.182500000000001,
+          "p95": -6.13075,
+          "max": -6.125
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.023175000000000057,
+          "p95": 0.000805499999999868,
+          "max": 0.003469999999999862
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.05110500000000001,
+          "p95": 0.05675249999999999,
+          "max": 0.05737999999999999
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.13449399999999995,
+          "p95": 0.25751679999999993,
+          "max": 0.2711859999999999
+        }
+      }
+    },
+    "noise1": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.04053500000000021,
+          "p95": -0.032331500000000624,
+          "max": -0.03142000000000067
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.14574499999999999,
+          "p95": -0.03038750000000001,
+          "max": -0.017570000000000002
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -5.6975,
+          "p95": -5.6232500000000005,
+          "max": -5.615
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -5.722500000000002,
+          "p95": -5.666250000000002,
+          "max": -5.660000000000002
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -5.719999999999999,
+          "p95": -5.6614999999999975,
+          "max": -5.654999999999998
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -5.719999999999999,
+          "p95": -5.6614999999999975,
+          "max": -5.654999999999998
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.00038000000000004697,
+          "p95": 0.07447299999999991,
+          "max": 0.08278999999999992
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.0013299999999999979,
+          "p95": 0.015649000000000027,
+          "max": 0.017240000000000033
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.1990465,
+          "p95": 0.38347314999999993,
+          "max": 0.40396499999999996
+        }
+      }
+    },
+    "noise5": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "clean_abort": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "closed": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": 19.385,
+          "p95": 25.7525,
+          "max": 26.46
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 1.237225,
+          "p95": 2.1045234999999995,
+          "max": 2.20089
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": -0.46143500000000004,
+          "p95": -0.32989550000000006,
+          "max": -0.31528000000000006
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    },
+    "occluded": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.011569999999999858,
+          "p95": -0.011209999999999897,
+          "max": -0.011169999999999902
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.01799,
+          "p95": 0.020294,
+          "max": 0.02055
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.427499999999999,
+          "p95": -6.416249999999999,
+          "max": -6.414999999999999
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.432499999999999,
+          "p95": -6.425749999999999,
+          "max": -6.424999999999999
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.432499999999999,
+          "p95": -6.43025,
+          "max": -6.43
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.432499999999999,
+          "p95": -6.43025,
+          "max": -6.43
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 0.008164999999999978,
+          "p95": 0.03399949999999996,
+          "max": 0.03686999999999996
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.050890000000000046,
+          "p95": 0.056686,
+          "max": 0.05732999999999999
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.00011299999999997423,
+          "p95": 0.06722600000000004,
+          "max": 0.07468300000000005
+        }
+      }
+    },
+    "pitch05": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.02344500000000016,
+          "p95": -0.017923500000000158,
+          "max": -0.01731000000000016
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.024650000000000005,
+          "p95": 0.05063300000000001,
+          "max": 0.05352000000000001
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.155,
+          "p95": -6.101000000000001,
+          "max": -6.095000000000001
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.162500000000001,
+          "p95": -6.097250000000002,
+          "max": -6.090000000000002
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.164999999999999,
+          "p95": -6.0975,
+          "max": -6.09
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.164999999999999,
+          "p95": -6.0975,
+          "max": -6.09
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.20672500000000005,
+          "p95": -0.1669855000000001,
+          "max": -0.1625700000000001
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.06446999999999997,
+          "p95": 0.06932100000000002,
+          "max": 0.06986000000000003
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.029173999999999978,
+          "p95": 0.18992569999999992,
+          "max": 0.20778699999999994
+        }
+      }
+    },
+    "roll1": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.03297999999999934,
+          "p95": -0.02438499999999939,
+          "max": -0.023429999999999396
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": 0.0030050000000000007,
+          "p95": 0.0400805,
+          "max": 0.0442
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.227499999999999,
+          "p95": -6.216249999999998,
+          "max": -6.214999999999998
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.232500000000002,
+          "p95": -6.2302500000000025,
+          "max": -6.230000000000002
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.234999999999999,
+          "p95": -6.234999999999999,
+          "max": -6.234999999999999
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.10197499999999993,
+          "p95": -0.050778499999999865,
+          "max": -0.04508999999999985
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.052794999999999925,
+          "p95": 0.05790249999999991,
+          "max": 0.05846999999999991
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": -0.003946999999999978,
+          "p95": 0.12917470000000003,
+          "max": 0.14396600000000004
+        }
+      }
+    },
+    "step1ms": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.020985000000000475,
+          "p95": -0.015922500000000284,
+          "max": -0.015360000000000262
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.062445,
+          "p95": -0.061468499999999995,
+          "max": -0.06136
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.202500000000001,
+          "p95": -6.195750000000002,
+          "max": -6.195000000000002
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.215,
+          "p95": -6.215,
+          "max": -6.215
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.215,
+          "p95": -6.210500000000001,
+          "max": -6.210000000000001
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.215,
+          "p95": -6.210500000000001,
+          "max": -6.210000000000001
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.04247999999999996,
+          "p95": -0.03144599999999992,
+          "max": -0.030219999999999914
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.05116999999999999,
+          "p95": 0.056704999999999936,
+          "max": 0.05731999999999993
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.24330649999999998,
+          "p95": 0.33334564999999994,
+          "max": 0.34334999999999993
+        }
+      }
+    },
+    "step2_5ms": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.022664999999999935,
+          "p95": -0.017170500000000113,
+          "max": -0.01656000000000013
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -0.03547000000000001,
+          "p95": -0.01844200000000001,
+          "max": -0.01655000000000001
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.21,
+          "p95": -6.201000000000001,
+          "max": -6.200000000000001
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.222499999999999,
+          "p95": -6.220249999999999,
+          "max": -6.219999999999999
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.222499999999998,
+          "p95": -6.220249999999999,
+          "max": -6.219999999999999
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.222499999999998,
+          "p95": -6.220249999999999,
+          "max": -6.219999999999999
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.034030000000000005,
+          "p95": -0.01621900000000003,
+          "max": -0.01424000000000003
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.05105500000000002,
+          "p95": 0.056693500000000036,
+          "max": 0.05732000000000004
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.252726,
+          "p95": 0.3489162,
+          "max": 0.35960400000000003
+        }
+      }
+    },
+    "unreachable": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -0.2,
+          "p95": -0.2,
+          "max": -0.2
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    },
+    "v10": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -0.10018999999999956,
+          "p95": -0.09741799999999978,
+          "max": -0.09710999999999981
+        },
+        "max_slip_mm": {
+          "n": 2,
+          "p50": -1.117205,
+          "p95": -1.0700675000000002,
+          "max": -1.0648300000000002
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -6.147500000000001,
+          "p95": -6.095750000000002,
+          "max": -6.090000000000002
+        },
+        "close_s": {
+          "n": 2,
+          "p50": -6.1575000000000015,
+          "p95": -6.092250000000001,
+          "max": -6.085000000000001
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -6.1625,
+          "p95": -6.09725,
+          "max": -6.09
+        },
+        "success_s": {
+          "n": 2,
+          "p50": -6.1625,
+          "p95": -6.09725,
+          "max": -6.09
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -0.247865,
+          "p95": -0.2431535000000001,
+          "max": -0.24263000000000012
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.08089000000000007,
+          "p95": 0.12773500000000004,
+          "max": 0.13294000000000006
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.06656999999999996,
+          "p95": 0.2541227999999999,
+          "max": 0.27496199999999993
+        }
+      }
+    },
+    "v20": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "early_contact": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": -2.7150750000000006,
+          "p95": -2.4840945000000008,
+          "max": -2.458430000000001
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -7.279999999999999,
+          "p95": -7.2395,
+          "max": -7.234999999999999
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -7.1625,
+          "p95": -4.0912500000000005,
+          "max": -3.75
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": -3.0262499999999997,
+          "p95": -0.9473490000000001,
+          "max": -0.7163599999999999
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.47258999999999995,
+          "p95": 0.473166,
+          "max": 0.47323
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.6658189999999999,
+          "p95": 0.7571032999999999,
+          "max": 0.767246
+        }
+      }
+    },
+    "yaw1": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "early_contact": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 2,
+        "only_b": 0,
+        "delta_pp": -100.0,
+        "p_exact": 0.5
+      },
+      "clean_abort": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 0,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 2,
+        "delta_pp": 100.0,
+        "p_exact": 0.5
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 2,
+          "p50": 3.159415,
+          "p95": 3.1786165,
+          "max": 3.1807499999999997
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 2,
+          "p50": -8.260000000000002,
+          "p95": -8.201500000000003,
+          "max": -8.195000000000002
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": -11.6175,
+          "p95": -11.556750000000001,
+          "max": -11.55
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 0.922195,
+          "p95": 1.0660915000000002,
+          "max": 1.0820800000000002
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.36825,
+          "p95": 0.579669,
+          "max": 0.60316
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 2,
+          "p50": 0.5768955,
+          "p95": 0.57694365,
+          "max": 0.576949
+        }
+      }
+    },
+    "yaw3": {
+      "n": 2,
+      "seeds": [
+        0,
+        1
+      ],
+      "success": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "early_contact": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "aborted": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "clean_abort": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "timeout": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "safe_refusal": {
+        "neither": 0,
+        "both": 2,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "unexpected": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "contacted": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "closed": {
+        "neither": 2,
+        "both": 0,
+        "only_a": 0,
+        "only_b": 0,
+        "delta_pp": 0.0,
+        "p_exact": 1.0
+      },
+      "paired_delta": {
+        "min_approach_sigma": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_approach_radial_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "pause_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "peak_normal_N": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_slip_mm": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "first_contact_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "close_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "sim_s": {
+          "n": 2,
+          "p50": 2.805,
+          "p95": 2.805,
+          "max": 2.805
+        },
+        "success_s": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        },
+        "max_base_deg": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "min_joint_margin_rad": {
+          "n": 2,
+          "p50": 0.0,
+          "p95": 0.0,
+          "max": 0.0
+        },
+        "first_100ms_sum_normal_impulse_Ns": {
+          "n": 0,
+          "p50": null,
+          "p95": null,
+          "max": null
+        }
+      }
+    }
+  },
+  "v1": {
+    "n": 40,
+    "passed": 28,
+    "clean_aborts": 6,
+    "early_contacts": 4,
+    "failure_ids": [
+      [
+        "blind",
+        0
+      ],
+      [
+        "blind",
+        1
+      ],
+      [
+        "noise5",
+        0
+      ],
+      [
+        "noise5",
+        1
+      ],
+      [
+        "unreachable",
+        0
+      ],
+      [
+        "unreachable",
+        1
+      ],
+      [
+        "v20",
+        0
+      ],
+      [
+        "v20",
+        1
+      ],
+      [
+        "yaw1",
+        0
+      ],
+      [
+        "yaw1",
+        1
+      ],
+      [
+        "yaw3",
+        0
+      ],
+      [
+        "yaw3",
+        1
+      ]
+    ]
+  },
+  "full": {
+    "n": 40,
+    "passed": 34,
+    "clean_aborts": 6,
+    "early_contacts": 0,
+    "failure_ids": [
+      [
+        "blind",
+        0
+      ],
+      [
+        "blind",
+        1
+      ],
+      [
+        "unreachable",
+        0
+      ],
+      [
+        "unreachable",
+        1
+      ],
+      [
+        "yaw3",
+        0
+      ],
+      [
+        "yaw3",
+        1
+      ]
+    ]
+  }
+}
