@@ -1532,7 +1532,7 @@ M347 1759 V0 H263 V1759 v0 v1759 h84z"/></svg></span></span></span><span class="
 </code></pre></div>
 <p>应看到进入 SYNC，稳定匹配一段时间后 DONE，且没有指垫接触。试着把跟踪结果与第六讲的六指保持数据比较。接近轴误差很小的轨迹，仍可能因为夹爪闭合时的深度或力控制错误而无法抓稳。</p><nav class="ends"><a href="#chapter-03"><small>← 上一章</small>03　从 RGB-D 图像到双臂的抓取目标</a><a href="#chapter-05"><small>下一章 →</small>05　从两点间距到双臂速度约束</a></nav></article><article id="chapter-05"><div class="number">第 05 章</div><h1>从两点间距到双臂速度约束</h1>
 <p><strong>学习目标</strong>　学完这一讲，你应该能看懂一对几何体为什么需要减速，亲自验证一条转腕轨迹会不会擦到捕获盘，并解释接触阶段为何要保留除指垫以外的防碰约束。</p>
-<p>示例均在 项目根目录下运行，使用当前项目的 <code>.venv/bin/python</code>。阅读顺序建议先看<a href="tests/test_collision.py">转腕测试</a>，再看<a href="planning/collision.py">碰撞预测</a>、<a href="control/visual_servo.py">速度求解器</a>和<a href="sim/extended.py">扩展接触场景</a>。</p>
+<p>示例均在项目根目录下运行，使用当前项目的 <code>.venv/bin/python</code>。阅读顺序建议先看<a href="tests/test_collision.py">转腕测试</a>，再看<a href="planning/collision.py">碰撞预测</a>、<a href="control/visual_servo.py">速度求解器</a>和<a href="sim/extended.py">扩展接触场景</a>。</p>
 <h2 id="chapter-05-1">1. 两个终点都安全，为什么其中一条路会撞<a aria-label="本节链接" class="permalink" href="#chapter-05-1">#</a></h2>
 <p>把张开的三根手指想象成绕腕关节转动的三根小杆。转腕时，靠外的指垫走过一段圆弧。即使夹爪中心在盘前 100 mm 处停得很稳，指垫仍可能从侧面扫过盘沿。</p>
 <p>在原模型的初始状态下，左右臂的第六关节从接近零开始转动。若直接为盘前 100 mm 求逆解，左腕终角约 3.249 rad。先对准盘前 150 mm 的中间位置时，左腕终角约 3.378 rad。后者改变了其他关节的联动和手指的扫掠路径。再退得更远也未必更好，旧 180 mm 中间位把腕角推到约 3.456 rad，左手掌与第五连杆之间只剩约 0.28 mm，低于本项目的腕内设计裕量。</p>

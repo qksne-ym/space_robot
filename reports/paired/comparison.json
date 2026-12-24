@@ -1,0 +1,961 @@
+[
+  {
+    "case": "static",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.21823,
+      "p95": 0.85918,
+      "p99": 1.3635,
+      "max": 1.72645
+    },
+    "pose_error_deg": {
+      "p50": 0.01423,
+      "p95": 0.08568,
+      "p99": 0.10239,
+      "max": 0.13649
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.0775,
+    "peak_normal_N": 4.01431,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.5476,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 5
+      },
+      "FAR": {
+        "body": 92,
+        "rejected": 1
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "static",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.14252,
+      "p95": 0.32173,
+      "p99": 0.3412,
+      "max": 0.34788
+    },
+    "pose_error_deg": {
+      "p50": 0.01226,
+      "p95": 0.06948,
+      "p99": 0.0867,
+      "max": 0.12086
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.07737,
+    "peak_normal_N": 4.01425,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.4496,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 17,
+        "single": 59
+      },
+      "NEAR": {
+        "single": 72
+      },
+      "CONTACT": {
+        "single": 119
+      }
+    }
+  },
+  {
+    "case": "translation",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.14609,
+      "p95": 0.89302,
+      "p99": 1.66794,
+      "max": 2.45673
+    },
+    "pose_error_deg": {
+      "p50": 0.00731,
+      "p95": 0.02824,
+      "p99": 0.09258,
+      "max": 0.20987
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06377,
+    "peak_normal_N": 4.01079,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 1.2351,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 95
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "translation",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.09297,
+      "p95": 0.36607,
+      "p99": 0.41544,
+      "max": 0.47517
+    },
+    "pose_error_deg": {
+      "p50": 0.00676,
+      "p95": 0.02813,
+      "p99": 0.07874,
+      "max": 0.1861
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06832,
+    "peak_normal_N": 4.01124,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 1.1685,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 16,
+        "single": 60
+      },
+      "NEAR": {
+        "single": 72
+      },
+      "CONTACT": {
+        "single": 119
+      }
+    }
+  },
+  {
+    "case": "v10",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.19175,
+      "p95": 0.64163,
+      "p99": 1.46724,
+      "max": 1.95
+    },
+    "pose_error_deg": {
+      "p50": 0.00817,
+      "p95": 0.01977,
+      "p99": 0.04095,
+      "max": 0.05428
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.07064,
+    "peak_normal_N": 4.01602,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.5563,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 95
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "v10",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.1199,
+      "p95": 0.40048,
+      "p99": 0.46936,
+      "max": 0.95002
+    },
+    "pose_error_deg": {
+      "p50": 0.00557,
+      "p95": 0.019,
+      "p99": 0.04346,
+      "max": 0.04994
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.07675,
+    "peak_normal_N": 4.01467,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.4763,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 13,
+        "single": 63
+      },
+      "NEAR": {
+        "single": 72
+      },
+      "CONTACT": {
+        "single": 119
+      }
+    }
+  },
+  {
+    "case": "v20",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.05565,
+      "p95": 0.55493,
+      "p99": 1.48587,
+      "max": 2.9
+    },
+    "pose_error_deg": {
+      "p50": 0.00861,
+      "p95": 0.03104,
+      "p99": 0.04087,
+      "max": 0.04347
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.1304,
+    "peak_normal_N": 4.01807,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.4626,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 99
+      },
+      "MID": {
+        "body": 75
+      },
+      "NEAR": {
+        "body": 73
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "v20",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.05828,
+      "p95": 0.15146,
+      "p99": 0.2098,
+      "max": 1.89995
+    },
+    "pose_error_deg": {
+      "p50": 0.00697,
+      "p95": 0.0232,
+      "p99": 0.03458,
+      "max": 0.03717
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.12912,
+    "peak_normal_N": 4.01687,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.4713,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 99
+      },
+      "MID": {
+        "pair": 75
+      },
+      "NEAR": {
+        "pair": 18,
+        "single": 55
+      },
+      "CONTACT": {
+        "single": 119
+      }
+    }
+  },
+  {
+    "case": "rotation",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.04363,
+      "p95": 0.48246,
+      "p99": 0.9177,
+      "max": 1.27159
+    },
+    "pose_error_deg": {
+      "p50": 0.00439,
+      "p95": 0.03645,
+      "p99": 0.04231,
+      "max": 0.04758
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.2124,
+    "peak_normal_N": 4.0203,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.5099,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 97
+      },
+      "MID": {
+        "body": 78
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "rotation",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.0343,
+      "p95": 0.16015,
+      "p99": 0.19641,
+      "max": 0.30939
+    },
+    "pose_error_deg": {
+      "p50": 0.00482,
+      "p95": 0.01509,
+      "p99": 0.01857,
+      "max": 0.0475
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.2079,
+    "peak_normal_N": 4.02,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.5146,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 97
+      },
+      "MID": {
+        "pair": 11,
+        "single": 35,
+        "body": 32
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "yaw1",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.02967,
+      "p95": 0.22385,
+      "p99": 0.80102,
+      "max": 1.43394
+    },
+    "pose_error_deg": {
+      "p50": 0.00294,
+      "p95": 0.01099,
+      "p99": 0.01459,
+      "max": 0.095
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.14656,
+    "peak_normal_N": 4.01167,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.4838,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 97
+      },
+      "MID": {
+        "body": 78
+      },
+      "NEAR": {
+        "body": 73
+      },
+      "CONTACT": {
+        "body": 118
+      }
+    }
+  },
+  {
+    "case": "yaw1",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.05023,
+      "p95": 0.17661,
+      "p99": 0.21068,
+      "max": 0.35832
+    },
+    "pose_error_deg": {
+      "p50": 0.00342,
+      "p95": 0.01012,
+      "p99": 0.0133,
+      "max": 0.095
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.1394,
+    "peak_normal_N": 4.01261,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.5095,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 97
+      },
+      "MID": {
+        "pair": 9,
+        "single": 69
+      },
+      "NEAR": {
+        "single": 72
+      },
+      "CONTACT": {
+        "single": 119
+      }
+    }
+  },
+  {
+    "case": "combined",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.03863,
+      "p95": 0.61714,
+      "p99": 1.65684,
+      "max": 3.83704
+    },
+    "pose_error_deg": {
+      "p50": 0.00578,
+      "p95": 0.0372,
+      "p99": 0.05231,
+      "max": 0.05968
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06613,
+    "peak_normal_N": 4.01311,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.2849,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 95
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "combined",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.041,
+      "p95": 0.2118,
+      "p99": 0.40467,
+      "max": 1.01549
+    },
+    "pose_error_deg": {
+      "p50": 0.00495,
+      "p95": 0.02211,
+      "p99": 0.03021,
+      "max": 0.03911
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06539,
+    "peak_normal_N": 4.01356,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.2928,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 18,
+        "single": 58
+      },
+      "NEAR": {
+        "single": 25,
+        "body": 47
+      },
+      "CONTACT": {
+        "body": 119
+      }
+    }
+  },
+  {
+    "case": "frequency10",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.02311,
+      "p95": 0.59426,
+      "p99": 1.76669,
+      "max": 3.04619
+    },
+    "pose_error_deg": {
+      "p50": 0.00508,
+      "p95": 0.03657,
+      "p99": 0.04612,
+      "max": 0.0617
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06736,
+    "peak_normal_N": 4.0121,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.307,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 2
+      },
+      "FAR": {
+        "body": 51
+      },
+      "MID": {
+        "body": 38
+      },
+      "NEAR": {
+        "body": 36
+      },
+      "CONTACT": {
+        "body": 59
+      }
+    }
+  },
+  {
+    "case": "frequency10",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.03947,
+      "p95": 0.21107,
+      "p99": 0.4722,
+      "max": 0.82391
+    },
+    "pose_error_deg": {
+      "p50": 0.00491,
+      "p95": 0.02159,
+      "p99": 0.02715,
+      "max": 0.05634
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06711,
+    "peak_normal_N": 4.01311,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.3091,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 2
+      },
+      "FAR": {
+        "pair": 51
+      },
+      "MID": {
+        "pair": 9,
+        "single": 29
+      },
+      "NEAR": {
+        "single": 12,
+        "body": 24
+      },
+      "CONTACT": {
+        "body": 59
+      }
+    }
+  },
+  {
+    "case": "latency150",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.03862,
+      "p95": 0.6983,
+      "p99": 2.0863,
+      "max": 6.474
+    },
+    "pose_error_deg": {
+      "p50": 0.00608,
+      "p95": 0.04671,
+      "p99": 0.06117,
+      "max": 0.07578
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06576,
+    "peak_normal_N": 4.01321,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.2768,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 5
+      },
+      "FAR": {
+        "body": 95
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 72
+      },
+      "CONTACT": {
+        "body": 117
+      }
+    }
+  },
+  {
+    "case": "latency150",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.04093,
+      "p95": 0.24393,
+      "p99": 0.70954,
+      "max": 1.70291
+    },
+    "pose_error_deg": {
+      "p50": 0.00549,
+      "p95": 0.02393,
+      "p99": 0.03988,
+      "max": 0.07577
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06854,
+    "peak_normal_N": 4.01367,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.2902,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 5
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 18,
+        "single": 58
+      },
+      "NEAR": {
+        "single": 24,
+        "body": 48
+      },
+      "CONTACT": {
+        "body": 117
+      }
+    }
+  },
+  {
+    "case": "blackout",
+    "variant": "panel",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.04015,
+      "p95": 0.60297,
+      "p99": 1.63397,
+      "max": 3.83704
+    },
+    "pose_error_deg": {
+      "p50": 0.00545,
+      "p95": 0.03689,
+      "p99": 0.05224,
+      "max": 0.05968
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06052,
+    "peak_normal_N": 4.01194,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.7757,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 7,
+        "rejected": 5
+      },
+      "FAR": {
+        "body": 95
+      },
+      "MID": {
+        "body": 76
+      },
+      "NEAR": {
+        "body": 76,
+        "rejected": 2
+      },
+      "CONTACT": {
+        "body": 118
+      }
+    }
+  },
+  {
+    "case": "blackout",
+    "variant": "staged",
+    "success": true,
+    "failure": [],
+    "pose_error_mm": {
+      "p50": 0.04169,
+      "p95": 0.20818,
+      "p99": 0.40056,
+      "max": 1.01549
+    },
+    "pose_error_deg": {
+      "p50": 0.0048,
+      "p95": 0.02207,
+      "p99": 0.02985,
+      "max": 0.03911
+    },
+    "six_pad_s": 5.0,
+    "max_slip_mm": 0.06303,
+    "peak_normal_N": 4.01314,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.815,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3,
+        "rejected": 5,
+        "body": 4
+      },
+      "FAR": {
+        "pair": 95
+      },
+      "MID": {
+        "pair": 18,
+        "single": 58
+      },
+      "NEAR": {
+        "single": 25,
+        "body": 51,
+        "rejected": 2
+      },
+      "CONTACT": {
+        "body": 118
+      }
+    }
+  },
+  {
+    "case": "yaw3",
+    "variant": "panel",
+    "success": false,
+    "failure": [
+      "no full path: turn IK",
+      "insufficient verified six-pad hold",
+      "disturbance not completed"
+    ],
+    "pose_error_mm": {
+      "p50": 0.12685,
+      "p95": 0.38895,
+      "p99": 0.99789,
+      "max": 1.18976
+    },
+    "pose_error_deg": {
+      "p50": 0.00024,
+      "p95": 0.00185,
+      "p99": 0.19035,
+      "max": 0.285
+    },
+    "six_pad_s": 0.0,
+    "max_slip_mm": 0.0,
+    "peak_normal_N": 0.0,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.0,
+    "observations_by_phase": {
+      "WAIT": {
+        "body": 3
+      },
+      "FAR": {
+        "body": 61
+      }
+    }
+  },
+  {
+    "case": "yaw3",
+    "variant": "staged",
+    "success": false,
+    "failure": [
+      "no full path: turn IK",
+      "insufficient verified six-pad hold",
+      "disturbance not completed"
+    ],
+    "pose_error_mm": {
+      "p50": 0.04586,
+      "p95": 0.10925,
+      "p99": 0.30079,
+      "max": 0.33123
+    },
+    "pose_error_deg": {
+      "p50": 0.00223,
+      "p95": 0.00858,
+      "p99": 0.19035,
+      "max": 0.285
+    },
+    "six_pad_s": 0.0,
+    "max_slip_mm": 0.0,
+    "peak_normal_N": 0.0,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.0,
+    "observations_by_phase": {
+      "WAIT": {
+        "pair": 3
+      },
+      "FAR": {
+        "pair": 61
+      }
+    }
+  },
+  {
+    "case": "blind",
+    "variant": "panel",
+    "success": false,
+    "failure": [
+      "no initial observations",
+      "insufficient verified six-pad hold",
+      "disturbance not completed"
+    ],
+    "pose_error_mm": {},
+    "pose_error_deg": {},
+    "six_pad_s": 0.0,
+    "max_slip_mm": 0.0,
+    "peak_normal_N": 0.0,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.0,
+    "observations_by_phase": {
+      "WAIT": {
+        "rejected": 17
+      }
+    }
+  },
+  {
+    "case": "blind",
+    "variant": "staged",
+    "success": false,
+    "failure": [
+      "no initial observations",
+      "insufficient verified six-pad hold",
+      "disturbance not completed"
+    ],
+    "pose_error_mm": {},
+    "pose_error_deg": {},
+    "six_pad_s": 0.0,
+    "max_slip_mm": 0.0,
+    "peak_normal_N": 0.0,
+    "early_contact": false,
+    "unexpected_contacts": [],
+    "max_approach_radial_mm": 0.0,
+    "observations_by_phase": {
+      "WAIT": {
+        "rejected": 17
+      }
+    }
+  }
+]

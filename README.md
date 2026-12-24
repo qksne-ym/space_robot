@@ -2,7 +2,7 @@
 
 在 MuJoCo 中，两台自由漂浮的卫星发生相对运动。服务星用基座 RGB-D 相机识别目标星面板和两个抓取盘，随观测更新双臂轨迹，完成对准、闭合和抓后保持。相机默认 20 Hz，物理和控制步长为 5 ms。接近时结合盘面可见性和面板位姿，抓持后用六个指垫的载荷判断是否稳定。
 
-[课程报告 PDF](reports/space_robot_course_report.pdf) · [可编辑 Word 版](reports/space_robot_course_report.docx) · [分阶段视觉与实验结果](staged_vision/validation.md) · [视觉输入协议](vision_grasp_plan/vision_interface.md)
+[课程报告 PDF](reports/space_robot_course_report.pdf) · [可编辑 Word 版](reports/space_robot_course_report.docx) · [报告数据索引](reports/README.md) · [分阶段视觉与实验结果](staged_vision/validation.md) · [视觉输入协议](vision_grasp_plan/vision_interface.md)
 
 ![双臂抓取仿真与指垫载荷](vision_grasp/results/v2/live/capture.png)
 

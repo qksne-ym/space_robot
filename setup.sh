@@ -31,17 +31,21 @@ if [[ -e .git ]]; then
 fi
 [[ -f "$scene" ]] || { echo "缺少 $scene。请用 git clone --recurse-submodules 获取工程或解压完整工程包。" >&2; exit 1; }
 
-if [[ ! -x .venv/bin/python ]]; then
-    python_bin=${PYTHON:-python3}
-    "$python_bin" -m venv .venv || { echo '请检查 Python 版本并安装对应的 venv 模块。' >&2; exit 1; }
-fi
 py=.venv/bin/python
+python_bin=${PYTHON:-python3}
+if [[ -x "$py" ]]; then
+    python_bin="$py"
+fi
+"$python_bin" -c 'import sys
+if not (3, 11) <= sys.version_info[:2] <= (3, 12):
+    sys.exit("需要 Python 3.11 或 3.12。如已有旧版 .venv，请移走后运行 PYTHON=python3.12 ./setup.sh。")
+print("Python", sys.version.split()[0])'
+if [[ ! -x "$py" ]]; then
+    "$python_bin" -m venv .venv || { echo '请安装与该 Python 版本匹配的 venv 模块。' >&2; exit 1; }
+fi
 "$py" -c 'import sys
 if sys.prefix == sys.base_prefix:
-    sys.exit("未检测到有效的 .venv 虚拟环境。")
-if not (3, 11) <= sys.version_info[:2] <= (3, 12):
-    sys.exit("当前依赖适用 Python 3.11/3.12。请移走已有 .venv 后用 PYTHON=python3.12 ./setup.sh 重建。")
-print("Python", sys.version.split()[0])'
+    sys.exit("未检测到有效的 .venv 虚拟环境。")'
 "$py" -m pip install --disable-pip-version-check "${requirements[@]}"
 "$py" -m pip check
 bash scripts/native.sh
