@@ -81,4 +81,4 @@ out=$(mktemp -d)
 
 ## 来源
 
-仿真场景来自 [xiaoyue-23/space-robot](https://github.com/xiaoyue-23/space-robot)。原始 C++ 源码来自课程提供的 `mnplt_sim-main.zip`，其 [package.xml](mnplt_sim-main/package.xml) 尚未给出明确的许可证。手册使用 [KaTeX](vision_grasp/tools/katex/LICENSE)。第三方代码和素材保留原有声明。
+仿真场景来自 [xiaoyue-23/space-robot](https://github.com/xiaoyue-23/space-robot)。原始 C++ 源码来自 `mnplt_sim-main.zip`，其 [package.xml](mnplt_sim-main/package.xml) 尚未给出明确的许可证。手册使用 [KaTeX](vision_grasp/tools/katex/LICENSE)。第三方代码和素材保留原有声明。
